@@ -1,0 +1,49 @@
+# 济南能华机电设备有限公司 · 数据中心HVDC高压直流电源
+
+> 济南能华机电设备有限公司专注数据中心HVDC高压直流电源、数据中心逆变电源、数据中心DC-DC电源的研发制造，覆盖240V/336V直流供电系统、整流模块、直流配电柜与监控系统，支持UPS改造与定制。
+
+## 站点定位
+https://hvdc.nhpwr.com 是济南能华机电设备有限公司面向数据中心 HVDC 高压直流供电的产品与技术站，覆盖数据中心HVDC高压直流电源、数据中心逆变电源、数据中心DC-DC电源三条产品线，以及新建与改造解决方案、行业应用、技术文章与常见问题。
+
+## 主要栏目
+- 产品中心: https://hvdc.nhpwr.com/product.html
+- 解决方案: https://hvdc.nhpwr.com/solution.html
+- 应用行业: https://hvdc.nhpwr.com/industry.html
+- 技术方案: https://hvdc.nhpwr.com/tech.html
+- 典型配置: https://hvdc.nhpwr.com/case.html
+- 资料下载: https://hvdc.nhpwr.com/download.html
+- 常见问题: https://hvdc.nhpwr.com/faq.html
+- 新闻资讯: https://hvdc.nhpwr.com/news.html
+- 关于我们: https://hvdc.nhpwr.com/about.html
+- 联系我们: https://hvdc.nhpwr.com/contact.html
+- English: https://hvdc.nhpwr.com/en/index.html
+
+## 产品线
+- 数据中心HVDC高压直流电源: https://hvdc.nhpwr.com/product/hvdc.html — 240V/336V 高压直流供电系统、整流模块、巴拿马电源、直流配电柜与监控，模块 N+1 冗余、电池直挂。
+- 数据中心逆变电源: https://hvdc.nhpwr.com/product/inverter.html — 把 HVDC 直流母线转换为 220V 单相或 380V 三相交流，用于机房存量 AC 设备、监控安防与老旧服务器供电。
+- 数据中心DC-DC电源: https://hvdc.nhpwr.com/product/dcdc.html — 把 240V/336V 高压直流转换为 48V、24V、12V 直流，用于通信设备、服务器辅助电源与机柜内分布式供电。
+- 240V高压直流供电系统: https://hvdc.nhpwr.com/product/hvdc-240-system.html — 模块化 240V HVDC 供电系统，整流模块 N+1 冗余、电池直挂直流母线，适用于新建与改造数据中心。
+- 336V高压直流供电系统: https://hvdc.nhpwr.com/product/hvdc-336-system.html — 面向运营商机房的 336V HVDC 系统，母线电压更高、线路损耗更低，配套 336V 整流模块与 336V 转 48V DC-DC。
+- HVDC整流模块: https://hvdc.nhpwr.com/product/hvdc-rectifier-module.html — 240V/336V 高压直流整流模块，10~40kW 热插拔，效率最高 97.5%（设计目标），用于系统扩容与备件替换。
+- 巴拿马电源一体机: https://hvdc.nhpwr.com/product/panama-power.html — 10kV 中压直接整流为 240V/336V 直流的一体化电源，省去低压变压器与低压柜，适合超大规模与智算中心。
+- 直流配电柜 / 列头柜: https://hvdc.nhpwr.com/product/dc-distribution-cabinet.html — HVDC 直流配电柜（列头柜），提供 24~72 路直流出线、分级保护、绝缘监测与支路计量，落地安装。
+- HVDC监控与绝缘监测系统: https://hvdc.nhpwr.com/product/hvdc-monitoring.html — HVDC 系统监控单元，集成母线监测、绝缘监测、电池巡检、支路采集与远程告警上传。
+- 240V单相逆变电源: https://hvdc.nhpwr.com/product/inverter-240v-single.html — 240V 直流转 220V 交流单相逆变电源，1~10kVA，纯正弦波输出，用于 HVDC 机房的监控、安防与存量 AC 设备。
+- 336V三相逆变电源: https://hvdc.nhpwr.com/product/inverter-336v-three-phase.html — 336V 直流转 380V 三相交流逆变电源，30~100kVA，用于 HVDC 机房空调、水泵、风机等三相负载。
+- 机架式逆变电源与逆变模块: https://hvdc.nhpwr.com/product/inverter-rack-module.html — 机柜内安装的 1kVA 机架式逆变电源与 5kW 热插拔逆变模块，支持 N+1 并机，适合机柜内 AC 设备分布式供电。
+- 240V/336V转48V DC-DC电源: https://hvdc.nhpwr.com/product/dcdc-240v-48v.html — 把 240V/336V 直流转换为 48V 直流，3~20kW，效率 96%~97%，支持均流与 N+1 并机，用于通信设备与服务器 48V 母线。
+- 240V转12V/24V DC-DC电源: https://hvdc.nhpwr.com/product/dcdc-240v-12v-24v.html — 240V 直流转 12V 或 24V 直流，2~3kW，用于监控、传感、工业设备等小功率直流负载。
+- 机架式与热插拔DC-DC模块: https://hvdc.nhpwr.com/product/dcdc-hot-swap-module.html — 1.5kW 机架式 DC-DC 电源与 5kW 热插拔 DC-DC 模块，支持 N+1 冗余与在线更换，适合机柜内分布式 48V 供电。
+
+## 解决方案
+- 超大规模IDC HVDC供电方案: https://hvdc.nhpwr.com/solution/hyperscale-idc.html — 面向超大规模与在建园区数据中心，从 10kV 进线到机柜末端直流配电的整链路方案，减少变换环节、提高效率与扩容弹性。
+- 存量机房UPS改HVDC改造方案: https://hvdc.nhpwr.com/solution/ups-to-hvdc.html — 保留原有交流配电与电池，用 HVDC 整流柜替代 UPS 主机，按列分区割接，改造期间不停机。
+- 智算中心/AI机柜供电方案: https://hvdc.nhpwr.com/solution/ai-compute-center.html — 单机柜功率 50~200kW 的智算中心，当前用 240V HVDC + 巴拿马电源，未来可平滑演进到 800V HVDC。
+- 边缘与集装箱数据中心供电方案: https://hvdc.nhpwr.com/solution/edge-container.html — 面向边缘节点与集装箱机房的小型化、预制化 HVDC 电源，支持无人值守与远程监控。
+- 金融数据中心双路冗余供电方案: https://hvdc.nhpwr.com/solution/finance-dc.html — 面向银行、证券等对可靠性要求高的数据中心，采用 2N 双母线 HVDC 架构，单点故障不影响负载。
+- 液冷数据中心供电方案: https://hvdc.nhpwr.com/solution/liquid-cooled-dc.html — 液冷机柜功率密度高、局部温度高，供电设备需耐高温并按液冷机房布局分区布置。
+- 通信机房/5G基站HVDC改造方案: https://hvdc.nhpwr.com/solution/telecom-room.html — 通信机房由传统 -48V 开关电源升级为 336V/240V HVDC，再经 DC-DC 给通信设备供电，减少变换级数。
+- 海外数据中心与出口项目供电方案: https://hvdc.nhpwr.com/solution/overseas.html — 面向东南亚、中东、欧洲等海外项目，提供英文资料、CE 认证与按当地电压制式定制的 HVDC/逆变/DC-DC 方案。
+
+## 联系方式
+电话 0531-68684888；手机/微信 18766446695；WhatsApp +8618766446695；邮箱 18766446695@163.com；地址 济南市高新区联合财富广场1号楼1506。

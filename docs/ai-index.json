@@ -1,0 +1,440 @@
+{
+ "domain": "https://hvdc.nhpwr.com",
+ "name": "济南能华机电设备有限公司",
+ "topic": "数据中心HVDC高压直流电源",
+ "updated": "2026-12-31",
+ "pages": [
+  {
+   "url": "https://hvdc.nhpwr.com/index.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/case.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/download.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/faq.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/about.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/contact.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/inverter.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dcdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240-system.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-336-system.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-rectifier-module.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/panama-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dc-distribution-cabinet.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-monitoring.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/inverter-240v-single.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/inverter-336v-three-phase.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/inverter-rack-module.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-48v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-12v-24v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dcdc-hot-swap-module.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/hyperscale-idc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/ups-to-hvdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/ai-compute-center.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/edge-container.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/finance-dc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/liquid-cooled-dc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/telecom-room.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/overseas.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry/internet-idc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry/telecom-operator.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry/finance-government.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry/ai-research.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry/industrial-energy.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/what-is-hvdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/hvdc-vs-ups.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/240v-or-336v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/ups-to-hvdc-steps.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/battery-direct-connection.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/inverter-in-hvdc-room.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/dcdc-48v-application.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/pue-calculation.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/case/case-2mw-hvdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/case/case-ups-retrofit.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/case/case-2-4mw-panama.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/case/case-600kw-336.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/case/case-edge-300kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/case/case-48v-overseas.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261220-hvdc-intro.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261221-hvdc-standard.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261222-336v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261223-panama.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261224-rectifier.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261225-dcdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261226-inverter.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261227-ai-800v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261228-colocation.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261229-battery.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261230-monitor.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261231-maintenance.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/n-20261231-overseas.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/q-hvdc-600kw-config.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/q-hvdc-1mw-retrofit.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/index.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/products.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/hvdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/inverter.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/dcdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/contact.html",
+   "type": "page"
+  }
+ ],
+ "products": [
+  {
+   "name": "240V高压直流供电系统",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240-system.html",
+   "spec": "300kW–1.2MW ｜ DC 240V ｜ 效率≥95%",
+   "summary": "模块化 240V HVDC 供电系统，整流模块 N+1 冗余、电池直挂直流母线，适用于新建与改造数据中心。"
+  },
+  {
+   "name": "336V高压直流供电系统",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-336-system.html",
+   "spec": "300kW–1.2MW ｜ DC 336V ｜ 效率≥95%",
+   "summary": "面向运营商机房的 336V HVDC 系统，母线电压更高、线路损耗更低，配套 336V 整流模块与 336V 转 48V DC-DC。"
+  },
+  {
+   "name": "HVDC整流模块",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-rectifier-module.html",
+   "spec": "10–40kW ｜ 效率96.5%–97.5% ｜ 热插拔",
+   "summary": "240V/336V 高压直流整流模块，10~40kW 热插拔，效率最高 97.5%（设计目标），用于系统扩容与备件替换。"
+  },
+  {
+   "name": "巴拿马电源一体机",
+   "url": "https://hvdc.nhpwr.com/product/panama-power.html",
+   "spec": "2.4MW ｜ AC 10kV 直转 DC 240V/336V ｜ 效率≥97%",
+   "summary": "10kV 中压直接整流为 240V/336V 直流的一体化电源，省去低压变压器与低压柜，适合超大规模与智算中心。"
+  },
+  {
+   "name": "直流配电柜 / 列头柜",
+   "url": "https://hvdc.nhpwr.com/product/dc-distribution-cabinet.html",
+   "spec": "400A / 630A ｜ 出线24–72路 ｜ 带绝缘监测",
+   "summary": "HVDC 直流配电柜（列头柜），提供 24~72 路直流出线、分级保护、绝缘监测与支路计量，落地安装。"
+  },
+  {
+   "name": "HVDC监控与绝缘监测系统",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-monitoring.html",
+   "spec": "7寸触摸屏 ｜ 绝缘监测 ｜ SNMP/Modbus",
+   "summary": "HVDC 系统监控单元，集成母线监测、绝缘监测、电池巡检、支路采集与远程告警上传。"
+  },
+  {
+   "name": "240V单相逆变电源",
+   "url": "https://hvdc.nhpwr.com/product/inverter-240v-single.html",
+   "spec": "1–10kVA ｜ DC 240V→AC 220V ｜ THD<3%",
+   "summary": "240V 直流转 220V 交流单相逆变电源，1~10kVA，纯正弦波输出，用于 HVDC 机房的监控、安防与存量 AC 设备。"
+  },
+  {
+   "name": "336V三相逆变电源",
+   "url": "https://hvdc.nhpwr.com/product/inverter-336v-three-phase.html",
+   "spec": "30–100kVA ｜ DC 336V→AC 380V ｜ 效率≥94%",
+   "summary": "336V 直流转 380V 三相交流逆变电源，30~100kVA，用于 HVDC 机房空调、水泵、风机等三相负载。"
+  },
+  {
+   "name": "机架式逆变电源与逆变模块",
+   "url": "https://hvdc.nhpwr.com/product/inverter-rack-module.html",
+   "spec": "1–5kW ｜ 19英寸1U / 热插拔模块 ｜ N+1 并机",
+   "summary": "机柜内安装的 1kVA 机架式逆变电源与 5kW 热插拔逆变模块，支持 N+1 并机，适合机柜内 AC 设备分布式供电。"
+  },
+  {
+   "name": "240V/336V转48V DC-DC电源",
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-48v.html",
+   "spec": "3–20kW ｜ 输入180–400V DC ｜ 效率≥96%",
+   "summary": "把 240V/336V 直流转换为 48V 直流，3~20kW，效率 96%~97%，支持均流与 N+1 并机，用于通信设备与服务器 48V 母线。"
+  },
+  {
+   "name": "240V转12V/24V DC-DC电源",
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-12v-24v.html",
+   "spec": "2–3kW ｜ DC 240V→12V/24V ｜ 效率≥95%",
+   "summary": "240V 直流转 12V 或 24V 直流，2~3kW，用于监控、传感、工业设备等小功率直流负载。"
+  },
+  {
+   "name": "机架式与热插拔DC-DC模块",
+   "url": "https://hvdc.nhpwr.com/product/dcdc-hot-swap-module.html",
+   "spec": "1.5–5kW ｜ 热插拔 N+1 ｜ 19英寸1U",
+   "summary": "1.5kW 机架式 DC-DC 电源与 5kW 热插拔 DC-DC 模块，支持 N+1 冗余与在线更换，适合机柜内分布式 48V 供电。"
+  }
+ ],
+ "solutions": [
+  {
+   "name": "超大规模IDC HVDC供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/hyperscale-idc.html"
+  },
+  {
+   "name": "存量机房UPS改HVDC改造方案",
+   "url": "https://hvdc.nhpwr.com/solution/ups-to-hvdc.html"
+  },
+  {
+   "name": "智算中心/AI机柜供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/ai-compute-center.html"
+  },
+  {
+   "name": "边缘与集装箱数据中心供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/edge-container.html"
+  },
+  {
+   "name": "金融数据中心双路冗余供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/finance-dc.html"
+  },
+  {
+   "name": "液冷数据中心供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/liquid-cooled-dc.html"
+  },
+  {
+   "name": "通信机房/5G基站HVDC改造方案",
+   "url": "https://hvdc.nhpwr.com/solution/telecom-room.html"
+  },
+  {
+   "name": "海外数据中心与出口项目供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/overseas.html"
+  }
+ ],
+ "industries": [
+  {
+   "name": "互联网与云计算",
+   "url": "https://hvdc.nhpwr.com/industry/internet-idc.html"
+  },
+  {
+   "name": "电信运营商",
+   "url": "https://hvdc.nhpwr.com/industry/telecom-operator.html"
+  },
+  {
+   "name": "金融与政务",
+   "url": "https://hvdc.nhpwr.com/industry/finance-government.html"
+  },
+  {
+   "name": "智算与科研院所",
+   "url": "https://hvdc.nhpwr.com/industry/ai-research.html"
+  },
+  {
+   "name": "工业与能源自建机房",
+   "url": "https://hvdc.nhpwr.com/industry/industrial-energy.html"
+  }
+ ],
+ "contact": {
+  "tel": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com",
+  "address": "济南市高新区联合财富广场1号楼1506"
+ }
+}

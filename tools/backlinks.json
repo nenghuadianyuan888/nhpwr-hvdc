@@ -1,0 +1,12 @@
+[
+ {"name": "DevElif", "url": "https://develif.com/api/submit", "method": "POST", "json": true,
+  "fields": {"name": "Nenghua Data Center Power", "url": "$url", "description": "$desc", "email": "$email", "tags": "$tags"}},
+ {"name": "TerraLink", "url": "https://rjcwild.xyz/submit", "method": "POST",
+  "fields": {"title": "$title", "url": "$url", "description": "$desc", "email": "$email"}},
+ {"name": "Zearches", "url": "https://zearches.com/submit", "method": "POST",
+  "fields": {"title": "$title", "url": "$url", "description": "$desc", "email": "$email"}},
+ {"name": "MeWebLink", "url": "https://meweblink.com/submit", "method": "POST",
+  "fields": {"title": "$title", "url": "$url", "description": "$desc", "email": "$email"}},
+ {"name": "ChipJourney", "url": "https://chipjourney.com/submit", "method": "POST",
+  "fields": {"title": "$title", "url": "$url", "description": "$desc", "email": "$email"}}
+]

@@ -1,0 +1,12 @@
+{
+ "published": [
+  "q-hvdc-1mw-retrofit",
+  "q-hvdc-600kw-config"
+ ],
+ "dates": [
+  {
+   "date": "2026-12-31",
+   "count": 2
+  }
+ ]
+}
