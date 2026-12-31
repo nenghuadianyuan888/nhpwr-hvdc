@@ -1,0 +1,65 @@
+[
+ {
+  "name": "Viesearch",
+  "date": "2026-12-31",
+  "url": "https://viesearch.com/submit",
+  "status": "submitted_confirmed",
+  "note": "邮箱验证已确认（confirm 链接来自 163 邮箱）；等待审核选套餐"
+ },
+ {
+  "name": "LinkCentre",
+  "date": "2026-12-31",
+  "url": "https://www.linkcentre.com/addurl/",
+  "status": "submitted_pending_review",
+  "note": "账号 nenghuahvdc 已邮箱激活；列表已提交，免费审核队列 #1776234"
+ },
+ {
+  "name": "Gainweb",
+  "date": "2026-12-31",
+  "url": "https://gainweb.org/submit.php",
+  "status": "submitted_pending_approval",
+  "note": "LINK_TYPE=2 免费；分类 Electrical(1184)"
+ },
+ {
+  "name": "ChipJourney",
+  "date": "2026-12-31",
+  "url": "https://chipjourney.com/directory/submit/",
+  "status": "submitted_pending_checks",
+  "note": "3步富表单+延时；分类 business-services"
+ },
+ {
+  "name": "MeWebLink",
+  "date": "2026-12-31",
+  "url": "https://meweblink.com/submit/",
+  "status": "listed",
+  "note": "提交后即时通过：Your website is now listed"
+ },
+ {
+  "name": "9Sites",
+  "date": "2026-12-31",
+  "url": "https://9sites.net/addurl.php",
+  "status": "submitted_pending_review",
+  "note": "vtype=reg 免费；分类 3_436 Industrial Supplies；二步确认 POST submit.php"
+ },
+ {
+  "name": "ActiveSearchResults",
+  "date": "2026-12-31",
+  "url": "https://www.activesearchresults.com/addwebsite.php",
+  "status": "added",
+  "note": "需先设 cookie asr_cookie_consent=accepted；返回 Added Web Site Confirmation"
+ },
+ {
+  "name": "InformationCrawler",
+  "date": "2026-12-31",
+  "url": "https://www.informationcrawler.com/submit.php",
+  "status": "submitted_pending_approval",
+  "note": "LINK_TYPE=2 免费；分类 368 Electrical"
+ },
+ {
+  "name": "llmslist (AI 目录)",
+  "date": "2026-12-31",
+  "url": "https://api.llmslist.com/api/sites",
+  "status": "submitted_pending_review",
+  "note": "llms.txt AI 目录，POST JSON；site id 6b365bf99208d161536e9d68"
+ }
+]
