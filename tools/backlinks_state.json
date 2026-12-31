@@ -51,8 +51,8 @@
   "last_result": {
    "ok": false,
    "code": 200,
-   "final": "https://zearches.com/?status=error&code=desc_too_short#submission-feedback",
-   "status": "error"
+   "final": "https://zearches.com/booking.php",
+   "status": null
   },
   "ok_count": 0,
   "try_count": 1
