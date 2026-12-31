@@ -21,10 +21,12 @@
   "last_date": "2026-12-31",
   "last_result": {
    "ok": false,
-   "error": "HTTP Error 406: Not Acceptable"
+   "code": 200,
+   "final": "https://zearches.com/?status=error&code=desc_too_short#submission-feedback",
+   "status": "error"
   },
   "ok_count": 0,
-  "try_count": 1
+  "try_count": 2
  },
  "MeWebLink": {
   "last_date": "2026-12-31",
@@ -42,6 +44,17 @@
    "error": "HTTP Error 406: Not Acceptable"
   },
   "ok_count": 0,
+  "try_count": 1
+ },
+ "rjcwild (TerraLink)": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://rjcwild.xyz/add.php",
+   "status": null
+  },
+  "ok_count": 1,
   "try_count": 1
  }
 }
