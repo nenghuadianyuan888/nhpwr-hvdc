@@ -61,5 +61,19 @@
   "url": "https://api.llmslist.com/api/sites",
   "status": "submitted_pending_review",
   "note": "llms.txt AI 目录，POST JSON；site id 6b365bf99208d161536e9d68"
+ },
+ {
+  "name": "247WebDirectory",
+  "date": "2026-12-31",
+  "url": "https://www.247webdirectory.com/submit",
+  "status": "submitted_pending_review",
+  "note": "ASP.NET 表单 POST /submit/save；分类 54 Business & Economy > Electronics；数学验证码；免费档 paid=N"
+ },
+ {
+  "name": "ai-index:llms.txt directory",
+  "date": "2026-12-31",
+  "url": "https://llmslist.com/submit",
+  "status": "submitted_pending_review",
+  "note": "POST https://api.llmslist.com/api/sites 返回 201；id 6b365bf99208d161536e9d68"
  }
 ]
