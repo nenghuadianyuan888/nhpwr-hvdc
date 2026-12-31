@@ -7,7 +7,7 @@ _BASE = os.path.dirname(os.path.abspath(__file__))
 
 def _extra_news():
     out = []
-    for name in ("extra_news.json", "farm_news.json"):
+    for name in ("extra_news.json", "farm_news2.json", "farm_news.json"):
         f = os.path.join(_BASE, "tools", name)
         if os.path.exists(f):
             try:

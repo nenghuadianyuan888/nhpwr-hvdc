@@ -3,12 +3,16 @@
  "name": "济南能华机电设备有限公司",
  "topic": "高压直流电源",
  "updated": "2026-12-31",
- "pages_total": 10231,
+ "pages_total": 30398,
  "shard_size": 5000,
  "shards": [
   "ai-index-1.json",
   "ai-index-2.json",
-  "ai-index-3.json"
+  "ai-index-3.json",
+  "ai-index-4.json",
+  "ai-index-5.json",
+  "ai-index-6.json",
+  "ai-index-7.json"
  ],
  "products": [
   {
