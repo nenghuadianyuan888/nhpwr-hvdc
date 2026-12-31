@@ -49,12 +49,12 @@
  "Zearches": {
   "last_date": "2026-12-31",
   "last_result": {
-   "ok": false,
+   "ok": true,
    "code": 200,
    "final": "https://zearches.com/booking.php",
-   "status": null
+   "status": "queued"
   },
-  "ok_count": 0,
+  "ok_count": 1,
   "try_count": 1
  }
 }

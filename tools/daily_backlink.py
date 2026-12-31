@@ -86,7 +86,11 @@ def submit(t):
     status = m.group(1) if m else ""
     ok = code < 400 and "status=error" not in final
     if t.get("type") == "rich":
-        ok = status == "success" or (ok and re.search(r"status=success|thank you|submitted successfully", body, re.I) is not None)
+        # 成功：跳 ?status=success，或进入 booking.php（已排队，凭邮箱可管理）
+        ok = (status == "success" or "booking.php" in final
+              or (ok and re.search(r"status=success|thank you|submitted successfully", body, re.I) is not None))
+        if "booking.php" in final:
+            status = "queued"
     return {"ok": bool(ok), "code": code, "final": final[:160], "status": status or None}
 
 def main():
