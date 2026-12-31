@@ -934,7 +934,7 @@ class Site:
             shard_names.append(name)
         smi = "".join(f'  <sitemap><loc>{self.D}/{name}</loc><lastmod>{p["build_date"]}</lastmod></sitemap>\n' for name in shard_names)
         self.w("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{smi}</sitemapindex>')
-        self.w("robots.txt", "User-agent: *\nAllow: /\n\n" + "\n".join(f"User-agent: {b}\nAllow: /" for b in (
+        self.w("robots.txt", "User-agent: *\nAllow: /\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\n\n" + "\n".join(f"User-agent: {b}\nAllow: /\nContent-Signal: search=yes, ai-input=yes, ai-train=yes" for b in (
             "GPTBot", "OAI-SearchBot", "ChatGPT-User", "OAI-AdsBot",
             "ClaudeBot", "Claude-SearchBot", "Claude-User", "Claude-Web",
             "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended",
