@@ -13,6 +13,15 @@ def _extra_news():
             return []
     return []
 
+def _extra_products():
+    f = os.path.join(_BASE, "tools", "extra_products.json")
+    if os.path.exists(f):
+        try:
+            return json.load(open(f, encoding="utf-8"))
+        except Exception:
+            return []
+    return []
+
 def pack():
     lines = [
         {
@@ -1144,7 +1153,7 @@ def pack():
         "standards": ["YD/T 2378-2020 通信用240V直流供电系统", "YD/T 3089-2016 通信用336V直流供电系统", "GB/T 38833-2020 信息通信用240V/336V直流供电系统技术要求和试验方法", "YD/T 3319-2018 通信用240V/336V输入的直流-直流电源模块", "YD/T 2555-2021 通信用240V/336V直流供电系统配电设备", "GB 50174-2017 数据中心设计规范"],
         "en_title": "Data Center HVDC Power Supply Manufacturer | 240V/336V Rectifier, Inverter, DC-DC — Nenghua",
         "en_desc": "Manufacturer of data center HVDC power supplies: 240V/336V rectifier systems, DC-AC inverters and 48V DC-DC converters. Factory direct, CE, OEM/ODM, fast delivery.",
-        "lines": lines, "products": products, "solutions": solutions, "industries": industries,
+        "lines": lines, "products": products + _extra_products(), "solutions": solutions, "industries": industries,
         "cases": cases, "tech": tech, "news": news_pool + _extra_news(), "downloads": downloads, "faq_groups": faq_groups,
         "featured": [products[0], products[6], products[9], products[2], products[3], products[7]],
     }

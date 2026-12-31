@@ -109,6 +109,54 @@
    "type": "page"
   },
   {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240v-300kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240v-600kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240v-1200kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-336v-600kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-rectifier-20kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-rectifier-40kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/inverter-240v-5kva.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/inverter-240v-10kva.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/inverter-336v-60kva.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-48v-5kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-48v-10kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/dcdc-336v-48v-10kw.html",
+   "type": "page"
+  },
+  {
    "url": "https://hvdc.nhpwr.com/solution/hyperscale-idc.html",
    "type": "page"
   },
@@ -317,6 +365,86 @@
    "type": "page"
   },
   {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-240-price-600kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-336-vendor.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-vs-ups-tco.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-rectifier-20-or-40kw.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-dc-cabinet-400-630.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-monitoring-data.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-inverter-5kva-load.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-inverter-336-60kva-ac.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-dcdc-10kw-parallel.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-dcdc-12-24-monitor.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-liquid-cooling-hvdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-edge-300kw-config.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-battery-calc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-insulation-monitor-select.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-dc-breaker-fuse.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-module-hotswap-steps.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-efficiency-curve.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-rack-dcdc-share.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-current-sharing.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/news/kw-hvdc-commissioning-checklist.html",
+   "type": "page"
+  },
+  {
    "url": "https://hvdc.nhpwr.com/en/index.html",
    "type": "page"
   },
@@ -413,6 +541,78 @@
    "url": "https://hvdc.nhpwr.com/product/dcdc-hot-swap-module.html",
    "spec": "1.5–5kW ｜ 热插拔 N+1 ｜ 19英寸1U",
    "summary": "1.5kW 机架式 DC-DC 电源与 5kW 热插拔 DC-DC 模块，支持 N+1 冗余与在线更换，适合机柜内分布式 48V 供电。"
+  },
+  {
+   "name": "240V 300kW高压直流电源系统",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240v-300kw.html",
+   "spec": "300kW ｜ DC 240V ｜ 效率≥95%",
+   "summary": "300kW 模块化 240V HVDC 系统：20kW 整流模块 16 只（15 用 1 备）、2V/400Ah 电池 120 节直挂、2 面 400A 列头柜，适用于中小型数据中心与边缘机房。"
+  },
+  {
+   "name": "240V 600kW高压直流电源系统",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240v-600kw.html",
+   "spec": "600kW ｜ DC 240V ｜ 效率≥95%",
+   "summary": "600kW 模块化 240V HVDC 系统：20kW 整流模块 31 只（30 用 1 备）、2 面整流柜、2V/800Ah 电池 120 节直挂、3 面 400A 列头柜，适用于大中型数据中心与 UPS 改造项目。"
+  },
+  {
+   "name": "240V 1.2MW高压直流电源系统",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-240v-1200kw.html",
+   "spec": "1.2MW ｜ DC 240V ｜ 效率≥95%",
+   "summary": "1.2MW 模块化 240V HVDC 系统：40kW 整流模块 31 只（30 用 1 备）、2 面整流柜、2V/1500Ah 电池 120 节直挂、5 面 400A 列头柜，适用于大型数据中心与智算中心。"
+  },
+  {
+   "name": "336V 600kW高压直流电源系统",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-336v-600kw.html",
+   "spec": "600kW ｜ DC 336V ｜ 效率≥95%",
+   "summary": "面向运营商与通信机房的 336V 600kW HVDC 系统：40kW 整流模块 16 只（15 用 1 备），母线电流更小、线路损耗更低，电池直挂，可配 336V 转 48V DC-DC 带通信设备。"
+  },
+  {
+   "name": "20kW HVDC整流模块",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-rectifier-20kw.html",
+   "spec": "20kW ｜ 240V/336V ｜ 效率≥96.5%",
+   "summary": "20kW 热插拔 HVDC 整流模块，输出 DC 240V 或 336V 可选，效率 ≥96.5%~97.5%，用于 HVDC 整流柜、模块扩容与备件更换。"
+  },
+  {
+   "name": "40kW HVDC整流模块",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-rectifier-40kw.html",
+   "spec": "40kW ｜ 240V/336V ｜ 效率≥97%",
+   "summary": "40kW 热插拔 HVDC 整流模块，输出 DC 240V（166A）或 336V（119A），效率 ≥97%~97.5%，用于 600kW 以上大容量 HVDC 系统，单柜模块数与铜排更省。"
+  },
+  {
+   "name": "240V转220V 5kVA单相逆变电源",
+   "url": "https://hvdc.nhpwr.com/product/inverter-240v-5kva.html",
+   "spec": "5kVA ｜ DC 240V→AC 220V ｜ THD<3%",
+   "summary": "240V 直流转 220V 交流 5kVA 机架式逆变电源，纯正弦波输出，效率 93%~94%，用于 HVDC 机房的监控、安防与存量交流设备供电。"
+  },
+  {
+   "name": "240V转220V 10kVA单相逆变电源",
+   "url": "https://hvdc.nhpwr.com/product/inverter-240v-10kva.html",
+   "spec": "10kVA ｜ DC 240V→AC 220V ｜ THD<3%",
+   "summary": "240V 直流转 220V 交流 10kVA 单相逆变电源，3U 机架结构，支持并机与静态旁路（选配），用于 HVDC 机房较大功率单相负载与 UPS 改造过渡。"
+  },
+  {
+   "name": "336V三相60kVA逆变电源",
+   "url": "https://hvdc.nhpwr.com/product/inverter-336v-60kva.html",
+   "spec": "60kVA ｜ DC 336V→AC 380V ｜ 效率≥94%",
+   "summary": "336V 直流转 380V 三相交流 60kVA 逆变电源，双变换在线式架构，额定电流 91A，效率 94%~95%，用于 HVDC 机房精密空调、水泵、风机等三相负载。"
+  },
+  {
+   "name": "240V转48V 5kW DC-DC电源",
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-48v-5kw.html",
+   "spec": "5kW ｜ DC 240V→DC 48V ｜ 效率≥96%",
+   "summary": "240V 直流转 48V 直流 5kW DC-DC 电源模块，输出 104A，效率 96%~97%，支持均流并机 N+1，用于通信设备与服务器 48V 母线。"
+  },
+  {
+   "name": "240V转48V 10kW DC-DC电源",
+   "url": "https://hvdc.nhpwr.com/product/dcdc-240v-48v-10kw.html",
+   "spec": "10kW ｜ DC 240V→DC 48V ｜ 效率≥96%",
+   "summary": "240V 直流转 48V 直流 10kW DC-DC 电源，输出 208A，效率 96%~97%，19 英寸 2U 结构，支持并机 N+1，用于大功率 48V 通信与服务器负载。"
+  },
+  {
+   "name": "336V转48V 10kW DC-DC电源",
+   "url": "https://hvdc.nhpwr.com/product/dcdc-336v-48v-10kw.html",
+   "spec": "10kW ｜ DC 336V→DC 48V ｜ 效率≥96.5%",
+   "summary": "336V 直流转 48V 直流 10kW DC-DC 电源，输出 208A，效率 96.5%~97%，用于运营商 336V HVDC 机房的 -48V 通信设备供电。"
   }
  ],
  "solutions": [

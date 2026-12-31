@@ -26,6 +26,18 @@
   <url><loc>https://hvdc.nhpwr.com/product/dcdc-240v-48v.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/dcdc-240v-12v-24v.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/dcdc-hot-swap-module.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-240v-300kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-240v-600kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-240v-1200kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-336v-600kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-rectifier-20kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-rectifier-40kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/inverter-240v-5kva.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/inverter-240v-10kva.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/inverter-336v-60kva.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/dcdc-240v-48v-5kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/dcdc-240v-48v-10kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/dcdc-336v-48v-10kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/hyperscale-idc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/ups-to-hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/ai-compute-center.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -78,6 +90,26 @@
   <url><loc>https://hvdc.nhpwr.com/news/q-hvdc-monitor-upgrade.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/news/q-hvdc-efficiency-actual.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/news/q-hvdc-battery-reuse.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-240-price-600kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-336-vendor.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-vs-ups-tco.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-rectifier-20-or-40kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-dc-cabinet-400-630.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-monitoring-data.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-inverter-5kva-load.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-inverter-336-60kva-ac.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-dcdc-10kw-parallel.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-dcdc-12-24-monitor.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-liquid-cooling-hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-edge-300kw-config.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-battery-calc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-insulation-monitor-select.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-dc-breaker-fuse.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-module-hotswap-steps.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-efficiency-curve.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-rack-dcdc-share.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-current-sharing.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/news/kw-hvdc-commissioning-checklist.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/en/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hvdc.nhpwr.com/en/products.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/en/hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
