@@ -10,6 +10,57 @@ def rel(d):
     return "../" * d
 
 
+# ---- 图片尺寸补齐（CLS / Lighthouse images-missing-dimensions）----
+_IMG_DIMS = {}
+_IMG_TAG_RE = re.compile(r"<img\b[^>]*>", re.I)
+_SRC_RE = re.compile(r'src="([^"]+)"', re.I)
+
+
+def _img_dims(fp):
+    if fp in _IMG_DIMS:
+        return _IMG_DIMS[fp]
+    dims = None
+    try:
+        if os.path.exists(fp):
+            with open(fp, "rb") as f:
+                head = f.read(32)
+            if head[:8] == b"\x89PNG\r\n\x1a\n":
+                w = int.from_bytes(head[16:20], "big"); h = int.from_bytes(head[20:24], "big")
+                dims = (w, h)
+            else:
+                from PIL import Image
+                with Image.open(fp) as im:
+                    dims = im.size
+    except Exception:
+        dims = None
+    _IMG_DIMS[fp] = dims
+    return dims
+
+
+def add_img_dims(content, html_path):
+    base = os.path.dirname(html_path)
+
+    def rep(m):
+        tag = m.group(0)
+        if re.search(r'\bwidth\s*=', tag, re.I):
+            return tag
+        ms = _SRC_RE.search(tag)
+        if not ms:
+            return tag
+        src = ms.group(1)
+        if src.startswith(("http://", "https://", "//", "data:")):
+            return tag
+        fp = os.path.normpath(os.path.join(base, src.split("?")[0].split("#")[0]))
+        d = _img_dims(fp)
+        if not d:
+            return tag
+        if tag.endswith("/>"):
+            return tag[:-2].rstrip() + f' width="{d[0]}" height="{d[1]}" />'
+        return tag[:-1].rstrip() + f' width="{d[0]}" height="{d[1]}">'
+
+    return _IMG_TAG_RE.sub(rep, content)
+
+
 class Site:
     def __init__(self, pack):
         self.p = pack
@@ -19,6 +70,11 @@ class Site:
     def w(self, path, content):
         p = os.path.join(self.dir, path.lstrip("/"))
         os.makedirs(os.path.dirname(p), exist_ok=True)
+        if p.endswith(".html"):
+            try:
+                content = add_img_dims(content, p)
+            except Exception:
+                pass
         open(p, "w", encoding="utf-8").write(content)
 
     # ---------- 公共组件 ----------
@@ -118,7 +174,8 @@ class Site:
 
     def head(self, title, desc, path, d=0, extra="", og="/assets/img/og.jpg", ld=None):
         p = self.p
-        url = self.D + path
+        cp = "/" if path == "/index.html" else path  # 首页规范 URL 用根路径，避免 / 与 /index.html 重复
+        url = self.D + cp
         nodes = [self.org_node(), self.website_node(),
                  {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
                   "isPartOf": {"@id": self.D + "/#website"}, "inLanguage": "zh-CN", "image": self.D + og}]
@@ -138,12 +195,12 @@ class Site:
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="keywords" content="{p["keywords"]}">
-<link rel="canonical" href="{self.D}{path}">
-<link rel="alternate" hreflang="zh-CN" href="{self.D}{path}">{alt_en}
-<link rel="alternate" hreflang="x-default" href="{self.D}{path}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="zh-CN" href="{url}">{alt_en}
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{p["name"]}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
-<meta property="og:url" content="{self.D}{path}"><meta property="og:image" content="{self.D}{og}">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{self.D}{og}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{rel(d)}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{rel(d)}assets/css/site.css">
@@ -849,7 +906,7 @@ class Site:
 
     def sitemap_files(self):
         p = self.p
-        paths = [("/index.html", "1.0"), ("/product.html", "0.9"), ("/solution.html", "0.9"), ("/industry.html", "0.8"),
+        paths = [("/", "1.0"), ("/product.html", "0.9"), ("/solution.html", "0.9"), ("/industry.html", "0.8"),
                  ("/tech.html", "0.7"), ("/case.html", "0.7"), ("/news.html", "0.7"), ("/download.html", "0.6"),
                  ("/faq.html", "0.7"), ("/about.html", "0.5"), ("/contact.html", "0.7")]
         paths += [(f'/product/{l["slug"]}.html', "0.9") for l in p["lines"]]

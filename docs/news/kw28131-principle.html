@@ -34,7 +34,7 @@
 <main class="main">
 <section class="page-hero"><div class="wrap">
   <div><div class="crumb"><a href="../index.html">首页</a><span>/</span><a href="../news.html">新闻资讯</a><span>/</span><em style="font-style:normal;color:#fff">技术文章</em></div><h1>600V 5kW直流稳流电源工作原理与主回路拓扑</h1><p>讲解600V 5kW直流稳流电源的主回路拓扑、高频变换与隔离、CV/CC 双环控制及保护设计，结合600V/5kW说明关键器件应力与选型要点。</p><div class="chips"><span>2026-12-31</span><span>技术文章</span></div></div>
-  <div class="ph-img"><img src="../assets/img/products/p6.png" alt="600V 5kW直流稳流电源工作原理与主回路拓扑"></div></div></section>
+  <div class="ph-img"><img src="../assets/img/products/p6.png" alt="600V 5kW直流稳流电源工作原理与主回路拓扑" width="257" height="586"></div></div></section>
 <section class="article"><div class="wrap"><div class="article-grid">
   <div class="prose"><h2>设备定位与典型规格</h2><p>在工业现场项目中，600V 5kW直流稳流电源通常承担直流供电或测试任务；本文以 600V/5kW 典型规格（额定电流约 8.33A）为核算基准。</p><p>工业现场的负载常带有电机、电磁阀等感性成分，关断瞬间会产生反峰电压，电源输出端需要留足余量并配置续流与吸收回路。</p><h2>工作原理：从输入到输出的变换过程</h2><p>600V 5kW直流稳流电源的主回路通常由输入整流、功率因数校正、高频逆变、隔离变压器、副边整流滤波与输出采样组成，能量经一次高频变换后送到负载端。</p><p>低压大电流机型采用全桥或半桥 IGBT/SiC 拓扑，副边同步整流可以进一步降低导通损耗，适合低电压大电流输出。</p><p>输入侧经三相整流与滤波后进入逆变桥，控制芯片按设定值调节占空比；输出电压、电流经隔离采样送回数字控制器，形成电压外环与电流内环的双闭环。</p><h2>CV/CC 双环怎么工作</h2><p>恒压模式下控制器稳定输出电压，负载电流由负载决定；恒流模式下控制器稳定输出电流，电压随负载变化。两种模式按设定值自动切换，并设置过压、过流与短路保护阈值。</p><p>数字控制芯片以数十千赫兹频率采样输出电压与电流，经 PID 运算后调整 PWM 占空比，使 600V 5kW直流稳流电源在负载突变时快速回到设定值。</p><p>软启动电路限制上电时的冲击电流，并机运行时各模块通过均流总线按比例分担负载，避免单个模块过载。</p><h2>器件应力与保护</h2><p>功率器件的耐压、通流与开关损耗决定整机可靠性；输出端配置快恢复二极管、滤波电感与电容，吸收回路抑制关断尖峰。</p><p>600V 5kW直流稳流电源通常具备过压、过流、短路、过温、缺相与防反接保护，并可通过干接点或 RS485 把故障状态上传到上位系统。</p><p>隔离变压器原副边之间按耐压要求设计绝缘距离，高压输出端与机壳、地之间保证足够爬电距离，控制板与主回路采用光耦或磁隔离。</p><h2>按额定值反推的工程数据</h2><p>核算口径如下：输出电流由 5kW÷600V 得到 8.33A，取 1.05 倍短时余量约 8.75A；损耗按效率 93.0% 计为 0.38 kW，对应风量约 112 m³/h、三相输入电流约 8.6 A。</p><p>配套数据：输出线选 4mm²，50m 往返压降 3.6V，占额定电压 0.61%；年输出电量 30,660 kWh，年损耗 2,308 kWh，年损耗电费约 1,615 元（电价 0.7 元/度）。</p><h2>工程师的落地建议</h2><p>600V 5kW直流稳流电源的报价与交期取决于电压等级、输出精度、冷却方式与通信接口，建议先确认 600V/5kW 的规格边界，再要求厂家提供配置清单与测试报告。</p><h2>相关阅读</h2><ul class="rel-list"><li><a href="../news/kw28133-install.html">45kV 6kW低纹波高压直流电源安装指南：接线、接地与首次上电</a></li><li><a href="../news/kw28134-maintenance.html">120kV 6kW高压直流开关电源维护保养与巡检周期</a></li><li><a href="../news/kw28135-fault.html">80V 15kW直流稳压电源故障处理：从告警到定位的步骤</a></li><li><a href="../news/kw28136-compare.html">150V 70kW电渗析电源和同类电源有什么区别：参数与场景对比</a></li><li><a href="../news/kw28137-parameters.html">1kV 100kW高压直流变换器参数解读：关键指标与测试条件</a></li></ul><div class="note">本文为技术说明，参数以项目技术协议与现场实测为准。</div></div>
   <aside class="aside">
@@ -60,7 +60,7 @@
     <li><a href="../faq.html">常见问题</a></li><li><a href="../news.html">新闻资讯</a></li>
     <li><a href="../about.html">关于我们</a></li></ul>
     <h4 style="margin-top:22px">联系方式</h4><ul><li>电话：0531-68684888</li><li>手机/微信：18766446695</li></ul></div>
-  <div><h4>微信咨询</h4><div class="ft-qr"><div><img src="../assets/img/qr-wechat.jpg" alt="客服微信二维码"><small>微信 / WhatsApp<br>+8618766446695</small></div></div>
+  <div><h4>微信咨询</h4><div class="ft-qr"><div><img src="../assets/img/qr-wechat.jpg" alt="客服微信二维码" width="682" height="703"><small>微信 / WhatsApp<br>+8618766446695</small></div></div>
   <div class="idx-links"><a href="../sitemap.xml">sitemap</a><a href="../robots.txt">robots</a><a href="../llms.txt">llms.txt</a><a href="../llms-full.txt">llms-full</a><a href="../ai-index.json">AI 索引</a><a href="../rss.xml">RSS</a></div></div>
 </div><div class="wrap"><div class="ft-bot"><span>© 2026 济南能华机电设备有限公司　保留所有权利</span><span>济南市高新区联合财富广场1号楼1506　<a href="../contact.html">联系我们</a></span></div></div></div></footer>
 <div class="service" id="service">
@@ -68,7 +68,7 @@
   <a class="sbtn" href="tel:0531-68684888"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 6c0-1 1-2 2-2z"/></svg>电话</a>
   <button class="sbtn" id="wxbtn"><svg viewBox="0 0 24 24"><path d="M9 4C5 4 2 6.7 2 10c0 2 1.2 3.7 3 4.8L4.5 17 7 15.6c.6.2 1.3.3 2 .3 3.9 0 7-2.6 7-5.9S12.9 4 9 4z"/></svg>微信</button>
   <a class="sbtn" href="https://wa.me/8618766446695" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WA</a>
-  <div class="pop" id="wxpop"><b>微信 · 18766446695</b><img src="../assets/img/qr-wechat.jpg" alt="客服微信二维码"><p>扫码添加，发送功率与工况即可获取选型建议</p></div>
+  <div class="pop" id="wxpop"><b>微信 · 18766446695</b><img src="../assets/img/qr-wechat.jpg" alt="客服微信二维码" width="682" height="703"><p>扫码添加，发送功率与工况即可获取选型建议</p></div>
 </div><button class="to-top" id="totop" aria-label="回到顶部">↑</button>
 <script>(function(){var b=document.getElementById('burger'),n=document.getElementById('nav');if(b)b.addEventListener('click',function(){n.classList.toggle('open')});var w=document.getElementById('wxbtn'),p=document.getElementById('wxpop');if(w)w.addEventListener('click',function(e){e.preventDefault();p.classList.toggle('show')});document.addEventListener('click',function(e){if(p&&p.classList.contains('show')&&!p.contains(e.target)&&!w.contains(e.target))p.classList.remove('show')});var t=document.getElementById('totop');if(t)t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>
 </body></html>

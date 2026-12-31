@@ -148,6 +148,10 @@ for u in locs:
 for h in html_set:
     if h == "404.html":
         continue
+    if h == "index.html":
+        if f"{DOMAIN}/" not in locs:
+            warns.append("页面未进 sitemap: " + h)
+        continue
     if f"{DOMAIN}/{h}" not in locs:
         warns.append("页面未进 sitemap: " + h)
 
@@ -172,7 +176,7 @@ try:
         _ai_pages = ai.get("pages", [])
     for pg in _ai_pages:
         u = pg["url"]
-        p = u[len(DOMAIN):].lstrip("/")
+        p = u[len(DOMAIN):].lstrip("/") or "index.html"
         if p not in html_set:
             errors.append("ai-index 指向不存在的页面: " + u)
     ll = read(os.path.join(DOCS, "llms.txt"))
