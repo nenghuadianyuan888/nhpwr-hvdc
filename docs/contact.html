@@ -57,10 +57,10 @@
     <script>
     (function(){var f=document.getElementById('inq');if(!f)return;f.addEventListener('submit',function(e){
       e.preventDefault();var b=f.querySelector('button'),m=document.getElementById('inqmsg');
-      var d={name:f.name.value,company:f.company.value,phone:f.phone.value,email:f.email.value,product:f.product.value,message:f.message.value};
+      var d={access_key:'dfc20db7-5da1-45a6-b925-7d88fa3fe0f0',subject:'【官网询盘】数据中心HVDC电源官网 - hvdc.nhpwr.com — '+f.name.value+' / '+(f.company.value||'个人'),name:f.name.value,company:f.company.value,phone:f.phone.value,email:f.email.value,product:f.product.value,message:f.message.value,page:location.href};
       b.disabled=true;b.textContent='提交中…';
-      fetch('https://formsubmit.co/ajax/18766446695@163.com',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
-      .then(function(r){return r.json()}).then(function(){m.textContent='已收到，工程师会在 24 小时内联系您。';m.style.color='#1657B8';b.textContent='已提交';})
+      fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw new Error('fail');m.textContent='已收到，工程师会在 24 小时内联系您。';m.style.color='#1657B8';b.textContent='已提交';})
       .catch(function(){m.textContent='网络异常，请直接致电 0531-68684888 或微信 18766446695。';b.disabled=false;b.textContent='重新提交';});
     });})();
     </script>
