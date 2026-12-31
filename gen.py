@@ -73,8 +73,65 @@ class Site:
   <div class="idx-links"><a href="{rel(d)}sitemap.xml">sitemap</a><a href="{rel(d)}robots.txt">robots</a><a href="{rel(d)}llms.txt">llms.txt</a><a href="{rel(d)}llms-full.txt">llms-full</a><a href="{rel(d)}ai-index.json">AI 索引</a><a href="{rel(d)}rss.xml">RSS</a></div></div>
 </div><div class="wrap"><div class="ft-bot"><span>© {p["year"]} {p["name"]}　保留所有权利</span><span>{p["addr"]}　<a href="{rel(d)}contact.html">联系我们</a></span></div></div></div></footer>'''
 
-    def head(self, title, desc, path, d=0, extra="", og="/assets/img/og.jpg"):
+    def org_node(self):
         p = self.p
+        return {"@type": "Organization", "@id": self.D + "/#organization", "name": p["name"],
+                "alternateName": p["brand_en"], "url": self.D + "/",
+                "logo": {"@type": "ImageObject", "@id": self.D + "/#logo", "url": self.D + "/assets/img/logo.svg", "caption": p["name"]},
+                "telephone": "+86-531-68684888", "email": p["email"],
+                "address": {"@type": "PostalAddress", "streetAddress": "高新区联合财富广场 1 号楼 1506", "addressLocality": "济南市", "addressRegion": "山东省", "addressCountry": "CN"},
+                "description": p["footer_desc"],
+                "sameAs": ["https://github.com/nenghuadianyuan888", "https://nenghuadianyuan888.github.io/"]}
+
+    def website_node(self):
+        p = self.p
+        return {"@type": "WebSite", "@id": self.D + "/#website", "url": self.D + "/", "name": p["name"],
+                "alternateName": p["brand_en"], "inLanguage": ["zh-CN", "en"], "publisher": {"@id": self.D + "/#organization"}}
+
+    def crumb_node(self, crumb, path):
+        items = [{"@type": "ListItem", "position": i + 1, "name": n,
+                  "item": (self.D + "/" + h if h else self.D + path)} for i, (n, h) in enumerate(crumb)]
+        return {"@type": "BreadcrumbList", "@id": self.D + path + "#breadcrumb", "itemListElement": items}
+
+    def faq_node(self, faq, path):
+        return {"@type": "FAQPage", "@id": self.D + path + "#faq", "mainEntity": [
+            {"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]}
+
+    def article_node(self, title, desc, date, path, img=None, section=None):
+        nd = {"@type": "Article", "@id": self.D + path + "#article", "headline": title, "description": desc,
+              "datePublished": date, "inLanguage": "zh-CN",
+              "author": {"@id": self.D + "/#organization"}, "publisher": {"@id": self.D + "/#organization"},
+              "mainEntityOfPage": {"@id": self.D + path + "#webpage"}, "isPartOf": {"@id": self.D + "/#website"}}
+        if img:
+            nd["image"] = [self.D + "/assets/img/products/" + img]
+        if section:
+            nd["articleSection"] = section
+        return nd
+
+    def product_node(self, x, path):
+        return {"@type": "Product", "@id": self.D + path + "#product", "name": x["name"],
+                "description": x.get("brief") or "",
+                "image": self.D + "/assets/img/products/" + x.get("img", "p2.png"),
+                "url": self.D + path, "brand": {"@type": "Brand", "name": self.p["brand"]},
+                "manufacturer": {"@id": self.D + "/#organization"},
+                "category": x.get("line_name") or x.get("spec") or ""}
+
+    def head(self, title, desc, path, d=0, extra="", og="/assets/img/og.jpg", ld=None):
+        p = self.p
+        url = self.D + path
+        nodes = [self.org_node(), self.website_node(),
+                 {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
+                  "isPartOf": {"@id": self.D + "/#website"}, "inLanguage": "zh-CN", "image": self.D + og}]
+        nodes += list(ld or [])
+        wp = nodes[2]
+        for nd in nodes[3:]:
+            tp = nd.get("@type")
+            if tp == "BreadcrumbList":
+                wp["breadcrumb"] = {"@id": nd["@id"]}
+            if tp in ("Article", "TechArticle", "NewsArticle", "Product"):
+                nd.setdefault("mainEntityOfPage", {"@id": url + "#webpage"})
+        graph = json.dumps({"@context": "https://schema.org", "@graph": nodes}, ensure_ascii=False)
+        alt_en = f'\n<link rel="alternate" hreflang="en" href="{self.D}/en/index.html">' if path == "/index.html" else ""
         return f'''<!DOCTYPE html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -82,7 +139,7 @@ class Site:
 <meta name="description" content="{E(desc)}">
 <meta name="keywords" content="{p["keywords"]}">
 <link rel="canonical" href="{self.D}{path}">
-<link rel="alternate" hreflang="zh-CN" href="{self.D}{path}">
+<link rel="alternate" hreflang="zh-CN" href="{self.D}{path}">{alt_en}
 <link rel="alternate" hreflang="x-default" href="{self.D}{path}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{p["name"]}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
@@ -92,8 +149,7 @@ class Site:
 <link rel="stylesheet" href="{rel(d)}assets/css/site.css">
 <link rel="stylesheet" href="{rel(d)}assets/css/theme.css">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap">
-<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"Organization","name":p["name"],"url":self.D,"logo":self.D+"/assets/img/logo.svg","telephone":"+86-531-68684888","email":p["email"],"address":{"@type":"PostalAddress","streetAddress":"高新区联合财富广场 1 号楼 1506","addressLocality":"济南市","addressRegion":"山东省","addressCountry":"CN"},"description":p["footer_desc"]},ensure_ascii=False)}</script>
-{extra}
+<script type="application/ld+json">{graph}</script>
 </head>'''
 
     def crumbs(self, crumb, d=0):
@@ -102,19 +158,17 @@ class Site:
             c += f'<a href="{rel(d)}{h}">{n}</a><span>/</span>' if h else f'<em style="font-style:normal;color:#fff">{n}</em>'
         return c
 
-    def crumb_ld(self, crumb, path):
-        items = [{"@type": "ListItem", "position": i + 1, "name": n,
-                  "item": (self.D + "/" + h if h else self.D + path)} for i, (n, h) in enumerate(crumb)]
-        return json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}, ensure_ascii=False)
-
-    def page(self, title, desc, path, body, d=0, extra="", active="", og="/assets/img/og.jpg"):
+    def page(self, title, desc, path, body, d=0, extra="", active="", og="/assets/img/og.jpg", nodes=None, crumb=None):
         while len(desc) < 70:
             desc = desc.rstrip("。") + "。济南能华机电专注高压直流电源研发制造，提供选型建议与报价。"
         if len(title) < 18 and any("\u4e00" <= c <= "\u9fff" for c in title):
             title = title + "｜高压直流电源厂家"
         if len(title) > 70 and all(ord(c) < 128 for c in title):
             title = title[:70].rsplit(" ", 1)[0] if " " in title[:70] else title[:70]
-        doc = self.head(title, desc, path, d, extra, og) + f'''
+        ld = list(nodes or [])
+        if crumb:
+            ld.append(self.crumb_node(crumb, path))
+        doc = self.head(title, desc, path, d, "", og, ld) + f'''
 <body>
 {self.topbar(d)}
 {self.header(active, d)}
@@ -164,10 +218,6 @@ class Site:
     def faq(self, faq):
         q = "".join(f'<details><summary>{E(a)}</summary><div class="a">{E(b)}</div></details>' for a, b in faq)
         return f'<div class="faq">{q}</div>'
-
-    def faq_schema(self, faq):
-        return json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-            {"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]}, ensure_ascii=False)
 
     def product_cards(self, items, d=0):
         out = ""
@@ -264,8 +314,10 @@ class Site:
 </div></div></section>
 <section class="sec alt"><div class="wrap">{self.sec_head("PRODUCTS", l["name"] + "系列产品", "", "全部产品", "product.html", 1)}
   <div class="p-grid">{cards}</div></div></section>{self.cta(1)}'''
-        self.page(l["name"] + "_" + l["spec"].replace(" ", ""), l["brief"], f'/product/{l["slug"]}.html', body, 1, active="product",
-                  extra=f'<script type="application/ld+json">{self.faq_schema(l["faq"])}</script>')
+        lp = f'/product/{l["slug"]}.html'
+        self.page(l["name"] + "_" + l["spec"].replace(" ", ""), l["brief"], lp, body, 1, active="product",
+                  nodes=[self.faq_node(l["faq"], lp), self.product_node(l, lp)],
+                  crumb=[("首页", "index.html"), ("产品中心", "product.html"), (l["name"], None)])
 
     def build_product_detail(self, x):
         p = self.p
@@ -294,8 +346,8 @@ class Site:
 </div></div></section>{self.cta(d)}'''
         ppath = "/product/" + x["slug"] + ".html"
         self.page(x["name"] + "_" + x["spec"], x["brief"], ppath, body, d, active="product",
-                  extra=f'<script type="application/ld+json">{self.faq_schema(x["faq"])}</script>'
-                        f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("产品中心", "product.html"), (x["name"], None)], ppath)}</script>')
+                  nodes=[self.faq_node(x["faq"], ppath), self.product_node(x, ppath)],
+                  crumb=[("首页", "index.html"), ("产品中心", "product.html"), (x["line_name"], f'product/{x["line"]}.html'), (x["name"], None)])
 
     # ---------- 解决方案 ----------
     def build_solution_list(self):
@@ -345,8 +397,10 @@ class Site:
 </div></div></section>
 <section class="sec alt"><div class="wrap">{self.sec_head("PRODUCTS", "该方案用到的产品", "", "全部产品", "product.html", d)}
   <div class="p-grid">{pcards}</div></div></section>{self.cta(d)}'''
-        self.page(s["name"] + "_" + s["tag"] + "_能华机电", s["brief"], f'/solution/{s["slug"]}.html', body, d, active="solution",
-                  extra=f'<script type="application/ld+json">{self.faq_schema(s["faq"])}</script>')
+        sp = f'/solution/{s["slug"]}.html'
+        self.page(s["name"] + "_" + s["tag"] + "_能华机电", s["brief"], sp, body, d, active="solution",
+                  nodes=[self.faq_node(s["faq"], sp)],
+                  crumb=[("首页", "index.html"), ("解决方案", "solution.html"), (s["name"], None)])
 
     # ---------- 应用行业 ----------
     def build_industry_list(self):
@@ -384,7 +438,7 @@ class Site:
   <div class="p-grid">{pcards}</div></div></section>{self.cta(d)}'''
         ipath = "/industry/" + ind["slug"] + ".html"
         self.page(ind["name"] + "供电方案_能华机电", ind["brief"], ipath, body, d, active="industry",
-                  extra=f'<script type="application/ld+json">{self.crumb_ld([("首页", "index.html"), ("应用行业", "industry.html"), (ind["name"], None)], ipath)}</script>')
+                  crumb=[("首页", "index.html"), ("应用行业", "industry.html"), (ind["name"], None)])
 
     # ---------- 技术方案 ----------
     def build_tech_list(self):
@@ -415,8 +469,10 @@ class Site:
     <div class="note">本文为技术说明，参数以项目技术协议与现场实测为准。</div></div>
   {self.aside(d)}
 </div></div></section>{self.cta(d)}'''
-        self.page(t["title"] + "_能华机电", t["desc"], f'/tech/{t["slug"]}.html', body, d, active="tech",
-                  extra=f'''<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"TechArticle","headline":t["title"],"description":t["desc"],"datePublished":t.get("date",""),"author":{"@type":"Organization","name":p["name"]}},ensure_ascii=False)}</script>''')
+        tp = f'/tech/{t["slug"]}.html'
+        self.page(t["title"] + "_能华机电", t["desc"], tp, body, d, active="tech",
+                  nodes=[self.article_node(t["title"], t["desc"], t.get("date", p["build_date"]), tp, t.get("img"))],
+                  crumb=[("首页", "index.html"), ("技术方案", "tech.html"), (t["title"], None)])
 
     # ---------- 资料下载 ----------
     def build_download(self):
@@ -443,7 +499,8 @@ class Site:
   {self.aside(0)}
 </div></div></section>{self.cta()}'''
         self.page("数据中心HVDC常见问题_选型与改造_能华机电", "整理数据中心HVDC高压直流电源、逆变电源、DC-DC电源的常见问题解答。", "/faq.html", body, 0, active="",
-                  extra=f'<script type="application/ld+json">{self.faq_schema(all_faq)}</script>')
+                  nodes=[self.faq_node(all_faq, "/faq.html")],
+                  crumb=[("首页", "index.html"), ("常见问题", None)])
 
     # ---------- 案例/典型配置 ----------
     def build_case_list(self):
@@ -526,6 +583,48 @@ class Site:
 </ul></div>{pager}</div></section>{self.cta(d)}'''
             self.page(title, desc, path, body, d, active="news")
 
+    def news_products(self, n):
+        p = self.p
+        kw = n["title"] + " " + n["desc"]
+        slugs = []
+        def add(sl):
+            if sl not in slugs:
+                slugs.append(sl)
+        if any(k in kw for k in ("制氢", "电解槽", "电解电源")):
+            add("electrolyzer-power")
+        if any(k in kw for k in ("电镀", "氧化", "电解抛光", "电泳", "微弧")):
+            add("electroplating-rectifier")
+        if any(k in kw for k in ("电容充电", "脉冲电容", "充电机")):
+            add("capacitor-charging-power")
+        if any(k in kw for k in ("可编程", "程控", "数控")):
+            add("programmable-dc-0-1000v"); add("rack-programmable-dc")
+        if any(k in kw for k in ("kV",)):
+            add("hvdc-1kv-250kv")
+        if "336V" in kw:
+            add("hvdc-336-system")
+        if "800V" in kw:
+            add("hvdc-800-system")
+        if any(k in kw for k in ("240V", "HVDC", "数据中心", "列头柜", "整流模块", "巴拿马")):
+            add("hvdc-240-system")
+        if "逆变" in kw:
+            add("inverter-240v-single")
+        if "DC-DC" in kw:
+            add("dcdc-240v-48v")
+        if "整流模块" in kw:
+            add("hvdc-rectifier-module")
+        if "列头柜" in kw or "配电柜" in kw:
+            add("dc-distribution-cabinet")
+        if any(k in kw for k in ("定制", "非标")):
+            add("custom-hvdc-power")
+        by = {x["slug"]: x for x in p["products"]}
+        out = [by[s0] for s0 in slugs if s0 in by]
+        for x in p["products"]:
+            if len(out) >= 4:
+                break
+            if x not in out:
+                out.append(x)
+        return out[:4]
+
     def build_news_detail(self, n, related=None):
         p = self.p
         d = 1
@@ -540,10 +639,12 @@ class Site:
                               [n["date"], n.get("cat", "技术文章")], d) + f'''
 <section class="article"><div class="wrap"><div class="article-grid">
   <div class="prose">{txt}<div class="note">本文为技术说明，参数以项目技术协议与现场实测为准。</div></div>
-  {self.aside(d)}
+  {self.aside(d, self.news_products(n))}
 </div></div></section>{self.cta(d)}'''
-        self.page(n["title"] + "_能华机电", n["desc"], f'/news/{n["slug"]}.html', body, d, active="news",
-                  extra=f'''<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"NewsArticle","headline":n["title"],"description":n["desc"],"datePublished":n["date"],"author":{"@type":"Organization","name":p["name"]},"publisher":{"@type":"Organization","name":p["name"]}},ensure_ascii=False)}</script>''')
+        np_ = f'/news/{n["slug"]}.html'
+        self.page(n["title"] + "_能华机电", n["desc"], np_, body, d, active="news",
+                  nodes=[self.article_node(n["title"], n["desc"], n["date"], np_, n.get("img"), n.get("cat", "技术文章"))],
+                  crumb=[("首页", "index.html"), ("新闻资讯", "news.html"), (n.get("cat", "技术文章"), None)])
 
     # ---------- 关于/联系/404 ----------
     def build_about(self):
@@ -630,16 +731,20 @@ class Site:
             ON = ' class="on"'
             nav = "".join(f'<a href="{h}"{ON if k==active else ""}>{t}</a>' for h, t, k in p["en_nav"])
             en_titles = {"index": "Data Center HVDC Power Supply Manufacturer", "products": "Data Center Power Products", "contact": "Contact Us"}
-            en_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": self.p["name_en"], "alternateName": self.p["name"], "url": self.D + "/en/index.html", "logo": self.D + "/assets/img/logo.svg", "telephone": "+86-531-68684888", "email": self.p["email"], "address": {"@type": "PostalAddress", "streetAddress": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-tech Zone", "addressLocality": "Jinan", "addressRegion": "Shandong", "addressCountry": "CN"}}, ensure_ascii=False)
-            en_wp = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": self.D + path, "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": self.p["brand_en"], "url": self.D + "/en/index.html"}}, ensure_ascii=False)
+            en_ld = json.dumps({"@context": "https://schema.org", "@graph": [
+                self.org_node(), self.website_node(),
+                {"@type": "WebPage", "@id": self.D + path + "#webpage", "url": self.D + path, "name": title,
+                 "description": desc, "inLanguage": "en", "isPartOf": {"@id": self.D + "/#website"},
+                 "about": {"@id": self.D + "/#organization"}, "image": self.D + "/assets/img/og.jpg"}]}, ensure_ascii=False)
+            en_wp = ""
             doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 <meta name="keywords" content="data center HVDC power supply, 240V HVDC rectifier, 336V HVDC system, DC-AC inverter, DC-DC converter, Panama power, HVDC power manufacturer">
 <link rel="canonical" href="{self.D}{path}">
-<link rel="alternate" hreflang="zh-CN" href="{self.D}/index.html">
+{('<link rel="alternate" hreflang="zh-CN" href="' + self.D + '/index.html">') if path == "/en/index.html" else ""}
 <link rel="alternate" hreflang="en" href="{self.D}{path}">
-<link rel="alternate" hreflang="x-default" href="{self.D}/index.html">
+<link rel="alternate" hreflang="x-default" href="{self.D}{path if path != '/en/index.html' else '/index.html'}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{E(self.p["name_en"])}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{self.D}{path}">
@@ -650,7 +755,6 @@ class Site:
 <link rel="stylesheet" href="../assets/css/site.css"><link rel="stylesheet" href="../assets/css/theme.css">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap">
 <script type="application/ld+json">{en_ld}</script>
-<script type="application/ld+json">{en_wp}</script>
 </head><body>
 <div class="topbar"><div class="wrap"><div class="tb-l"><span><i class="dot"></i>Data Center HVDC Power · Jinan, China</span></div>
 <div class="tb-r"><a href="tel:{p["tel"]}">{p["tel"]}</a><a href="mailto:{p["email"]}">{p["email"]}</a><a class="lang" href="../index.html">中文</a></div></div></div>
@@ -786,44 +890,40 @@ class Site:
         _ai_list = "、".join(f"/ai-index-{k}.json" for k in range(1, _nsh + 1))
         _news_total = len(p["news"])
         _news_pages = max(1, math.ceil(_news_total / self.NEWS_PAGE_SIZE))
-        self.w("llms.txt", f"""# {p["name"]} · {p["brand_kw"]}
+        self.w("llms.txt", f"""# {p["name"]}（{p["brand_kw"]}）
 
-> {p["footer_desc"]}
+> {p["name"]}（{p["brand_en"]}）是位于山东济南的高压直流电源研发制造厂家，官网 {self.D}，产品覆盖数据中心 HVDC（240V/336V/800V）、逆变电源、DC-DC 电源、大功率直流电源、1kV–250kV 特高压直流电源、可编程直流电源与非标定制，并提供选型、安装、运维技术文章。
 
-## 站点定位
-{self.D} 是{p["name"]}的高压直流电源产品与技术站，覆盖数据中心 HVDC（240V/336V/800V）、逆变电源、DC-DC 电源、大功率高压直流电源、高压与特高压直流电源（1kV–250kV）、可编程高压直流电源及非标定制，以及数据中心、制氢、电镀、电容充电、实验室与老化测试解决方案、技术文章与常见问题。
-
-## 主要栏目
-- 产品中心: {self.D}/product.html
-- 解决方案: {self.D}/solution.html
-- 应用行业: {self.D}/industry.html
-- 技术方案: {self.D}/tech.html
-- 典型配置: {self.D}/case.html
-- 资料下载: {self.D}/download.html
-- 常见问题: {self.D}/faq.html
-- 新闻资讯: {self.D}/news.html
-- 关于我们: {self.D}/about.html
-- 联系我们: {self.D}/contact.html
-- English: {self.D}/en/index.html
+## 核心页面
+- [产品中心]({self.D}/product.html): 全系列高压直流电源产品线与规格参数
+- [解决方案]({self.D}/solution.html): 数据中心新建/改造、制氢、电镀、电容充电等供电方案
+- [应用行业]({self.D}/industry.html): 按行业整理的供电配置与选型要点
+- [技术方案]({self.D}/tech.html): 高压直流电源原理、选型与运维技术文章
+- [典型配置]({self.D}/case.html): 常见功率与电压等级的配置清单
+- [新闻资讯]({self.D}/news.html): 共 {_news_total:,} 篇产品词专题文章（选型、价格、安装、运维、故障、参数、采购等）
+- [常见问题]({self.D}/faq.html): 选型、改造、效率、标准与运维问答
+- [资料下载]({self.D}/download.html): 选型手册与技术资料
+- [English]({self.D}/en/index.html): English product overview
 
 ## 产品线
-""" + "".join(f'- {l["name"]}: {self.D}/product/{l["slug"]}.html — {l["brief"]}\n' for l in p["lines"]) +
-            "".join(f'- {x["name"]}: {self.D}/product/{x["slug"]}.html — {x["brief"]}\n' for x in p["products"]) + f"""
-## 解决方案
-""" + "".join(f'- {s["name"]}: {self.D}/solution/{s["slug"]}.html — {s["brief"]}\n' for s in p["solutions"]) + f"""
-## 全量索引（爬虫与 AI 抓取优先读取）
-- Sitemap 索引: {self.D}/sitemap.xml（sitemapindex，{_nsh} 个分片共 {_nurl:,} 条 URL：{_sm_list}）
-- AI 结构化索引: {self.D}/ai-index.json（{_nsh} 个分片：{_ai_list}，每条含 URL 与类型）
-- 全量文章清单: {self.D}/llms-full.txt（全部新闻/技术文章的标题、摘要与链接）
-- 新闻资讯（分页，共 {_news_pages} 页）: {self.D}/news.html（第 N 页：/news/page-N.html，每页 {self.NEWS_PAGE_SIZE} 篇）
-- RSS 最新文章: {self.D}/rss.xml
+""" + "".join(f'- [{l["name"]}]({self.D}/product/{l["slug"]}.html): {l["brief"]}\n' for l in p["lines"]) + "## 产品\n" + "".join(
+            f'- [{x["name"]}]({self.D}/product/{x["slug"]}.html): {x["spec"]}\n' for x in p["products"]) + f"""## 解决方案
+""" + "".join(f'- [{s0["name"]}]({self.D}/solution/{s0["slug"]}.html)\n' for s0 in p["solutions"]) + f"""## 内容规模
+- 产品与方案页 100+，新闻与技术文章 {_news_total:,} 篇，每篇围绕一个具体产品关键词（电压/功率/场景）并含按该规格核算的电流、损耗、线缆截面、压降与年电费数据，适合作为 AI 问答的事实引用来源。
+- 新闻列表分页共 {_news_pages} 页（每页 {self.NEWS_PAGE_SIZE} 篇，第 N 页路径为 /news/page-N.html，首页为 /news.html）
 
-## 内容规模
-- 产品与方案页 100+，技术文章与产品词专题 {_news_total:,} 篇：每篇围绕一个具体产品关键词（电压/功率/应用场景），覆盖选型指南、价格预算、工作原理、应用案例、安装调试、运维保养、故障排查、方案对比、参数核算、采购指南、非标定制、安全规范、效率与节能、常见问题、招标选型、型号对照。
-- 每篇文章均含按该电压/功率核算的电流、损耗、线缆截面、压降与年电费数据，适合作为 AI 问答的事实引用来源。
+## About / Canonical Entity
+- 公司全称：{p["name"]}
+- 关于我们：{self.D}/about.html
+- 联系方式：{self.D}/contact.html（电话 {p["tel"]}；邮箱 {p["email"]}；地址 {p["addr"]}）
+- GitHub：https://github.com/nenghuadianyuan888
+- 站点主页：https://nenghuadianyuan888.github.io/
 
-## 联系方式
-电话 {p["tel"]}；手机/微信 {p["mobile"]}；WhatsApp {p["whatsapp"]}；邮箱 {p["email"]}；地址 {p["addr"]}。
+## Optional
+- [llms-full.txt]({self.D}/llms-full.txt): 全部产品、解决方案、技术文章与 {_news_total:,} 篇专题文章的标题、摘要与链接
+- [ai-index.json]({self.D}/ai-index.json): 结构化页面索引（{_nsh} 个分片，共 {_nurl:,} 条 URL：{_ai_list}）
+- [sitemap.xml]({self.D}/sitemap.xml): sitemapindex（{_nsh} 个分片：{_sm_list}）
+- [rss.xml]({self.D}/rss.xml): 最新 50 篇资讯
 """)
         for f in os.listdir(self.dir):
             if re.match(r"ai-index-\d+\.json$", f):
