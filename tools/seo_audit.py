@@ -117,7 +117,27 @@ for f in pages:
 
 # 4. sitemap
 sm = read(os.path.join(DOCS, "sitemap.xml"))
-locs = set(re.findall(r"<loc>(.*?)</loc>", sm))
+locs = set()
+shard_files = []
+if "<sitemapindex" in sm:
+    for su in re.findall(r"<loc>(.*?)</loc>", sm):
+        if not su.startswith(DOMAIN + "/"):
+            errors.append("sitemapindex 非本站 URL: " + su)
+            continue
+        sf = os.path.join(DOCS, su[len(DOMAIN) + 1:])
+        if not os.path.exists(sf):
+            errors.append("sitemapindex 分片不存在: " + su)
+            continue
+        shard_files.append(sf)
+        locs |= set(re.findall(r"<loc>(.*?)</loc>", read(sf)))
+    # 未被索引引用的旧分片
+    ref = {os.path.abspath(f) for f in shard_files}
+    for f in glob.glob(os.path.join(DOCS, "sitemap-*.xml")):
+        if os.path.abspath(f) not in ref:
+            errors.append("存在未纳入 sitemapindex 的旧分片: " + rel(f))
+    print(f"sitemapindex 分片: {len(shard_files)}  每片URL: {[len(re.findall(r'<loc>', read(f))) for f in shard_files]}")
+else:
+    locs = set(re.findall(r"<loc>(.*?)</loc>", sm))
 for u in locs:
     if not u.startswith(DOMAIN):
         errors.append("sitemap 非本站 URL: " + u)
@@ -138,7 +158,19 @@ for name in ("robots.txt", "llms.txt", "llms-full.txt", "ai-index.json", "rss.xm
         errors.append("缺少或过小的索引文件: " + name)
 try:
     ai = json.load(open(os.path.join(DOCS, "ai-index.json"), encoding="utf-8"))
-    for pg in ai.get("pages", []):
+    _ai_pages = []
+    if "shards" in ai:
+        for sn in ai["shards"]:
+            sfp = os.path.join(DOCS, sn)
+            if not os.path.exists(sfp):
+                errors.append("ai-index 分片缺失: " + sn)
+                continue
+            _ai_pages += json.load(open(sfp, encoding="utf-8")).get("pages", [])
+        if ai.get("pages_total") != len(_ai_pages):
+            errors.append(f"ai-index pages_total 不一致: {ai.get('pages_total')} vs {len(_ai_pages)}")
+    else:
+        _ai_pages = ai.get("pages", [])
+    for pg in _ai_pages:
         u = pg["url"]
         p = u[len(DOMAIN):].lstrip("/")
         if p not in html_set:

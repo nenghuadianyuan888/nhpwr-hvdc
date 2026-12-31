@@ -6,13 +6,15 @@ from content_ext import ext as _ext
 _BASE = os.path.dirname(os.path.abspath(__file__))
 
 def _extra_news():
-    f = os.path.join(_BASE, "tools", "extra_news.json")
-    if os.path.exists(f):
-        try:
-            return json.load(open(f, encoding="utf-8"))
-        except Exception:
-            return []
-    return []
+    out = []
+    for name in ("extra_news.json", "farm_news.json"):
+        f = os.path.join(_BASE, "tools", name)
+        if os.path.exists(f):
+            try:
+                out += json.load(open(f, encoding="utf-8"))
+            except Exception:
+                pass
+    return out
 
 def _extra_products():
     f = os.path.join(_BASE, "tools", "extra_products.json")
@@ -1157,7 +1159,8 @@ def pack():
         "en_desc": "High voltage DC power supply manufacturer: data center HVDC 240V/336V/800V, high power DC to 1MW, 1kV-250kV HV supplies, programmable and custom. OEM/ODM.",
         "lines": lines + _E["lines"], "products": products + _extra_products() + _E["products"],
         "solutions": solutions + _E["solutions"], "industries": industries + _E["industries"],
-        "cases": cases, "tech": tech + _E["tech"], "news": news_pool + _extra_news(), "downloads": downloads,
+        "cases": cases, "tech": tech + _E["tech"],
+        "news": sorted(news_pool + _extra_news(), key=lambda n: n.get("date", ""), reverse=True), "downloads": downloads,
         "faq_groups": faq_groups + _E["faq_groups"],
         "featured": [products[0], products[6], products[9], products[2], products[3], products[7]] +
                     [x for x in _E["products"] if x["slug"] in ("hvdc-800-system", "high-power-programmable-dc", "hvdc-1kv-250kv")],

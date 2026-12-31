@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """数据中心 HVDC 电源官网静态站生成器（中文站 + /en，GitHub Pages 零后端）"""
-import os, json, html, shutil
+import os, json, html, shutil, re, math
 
 E = html.escape
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -471,22 +471,70 @@ class Site:
         self.page(c["title"] + "_能华机电", c["brief"], f'/case/{c["slug"]}.html', body, d, active="case")
 
     # ---------- 新闻 ----------
+    NEWS_PAGE_SIZE = 120
+
     def build_news_list(self):
         p = self.p
-        items = "".join(f'''<li><a href="news/{n["slug"]}.html"><time>{n["date"]}</time>
-  <div><h3>{E(n["title"])}</h3><p>{E(n["desc"])}</p></div><span class="arw">→</span></a></li>''' for n in p["news"])
-        body = self.page_hero("新闻资讯", p["news_page_p"], "p2.png", [("首页", "index.html"), ("新闻资讯", None)]) + f'''
+        news = p["news"]
+        ps = self.NEWS_PAGE_SIZE
+        total = max(1, math.ceil(len(news) / ps))
+        self.news_pages = total
+
+        def href_for(cur, k):
+            if cur == 1:
+                return f"news/page-{k}.html"
+            if k == 1:
+                return "../news.html"
+            return f"page-{k}.html"
+
+        for pn in range(1, total + 1):
+            d = 0 if pn == 1 else 1
+            chunk = news[(pn - 1) * ps: pn * ps]
+            items = "".join(f'''<li><a href="{rel(d)}news/{n["slug"]}.html"><time>{n["date"]}</time>
+  <div><h3>{E(n["title"])}</h3><p>{E(n["desc"])}</p></div><span class="arw">→</span></a></li>''' for n in chunk)
+            pager = ""
+            if total > 1:
+                pg = []
+                if pn > 1:
+                    pg.append(f'<a href="{href_for(pn, pn-1)}">上一页</a>')
+                lo, hi = max(1, pn - 3), min(total, pn + 3)
+                if lo > 1:
+                    pg.append(f'<a href="{href_for(pn, 1)}">1</a><span>…</span>')
+                for k in range(lo, hi + 1):
+                    if k == pn:
+                        pg.append(f'<em aria-current="page">{k}</em>')
+                    else:
+                        pg.append(f'<a href="{href_for(pn, k)}">{k}</a>')
+                if hi < total:
+                    pg.append(f'<span>…</span><a href="{href_for(pn, total)}">{total}</a>')
+                if pn < total:
+                    pg.append(f'<a href="{href_for(pn, pn+1)}">下一页</a>')
+                pager = '<nav class="pager" aria-label="分页导航" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 0;align-items:center">' + "".join(pg) + '</nav>'
+            if pn == 1:
+                title = "新闻资讯_" + p["brand_kw"] + "_能华机电"
+                desc = p["news_page_p"]
+                path = "/news.html"
+                hero_title = "新闻资讯"
+            else:
+                title = f"新闻资讯第{pn}页_{p['brand_kw']}_能华机电"
+                desc = f"高压直流电源与HVDC技术文章第{pn}页，涵盖产品选型、价格预算、安装调试、运维保养、故障排查与行业应用等共{len(news)}篇技术内容，按发布时间分页浏览。"
+                path = f"/news/page-{pn}.html"
+                hero_title = f"新闻资讯（第{pn}页）"
+            body = self.page_hero(hero_title, p["news_page_p"], "p2.png", [("首页", "index.html"), ("新闻资讯", "news.html") if pn > 1 else ("新闻资讯", None)], None, d) + f'''
 <section class="sec"><div class="wrap"><div class="news-list"><ul>
 <!-- NEWS_ITEMS_START -->{items}<!-- NEWS_ITEMS_END -->
-</ul></div></div></section>{self.cta()}'''
-        self.page("新闻资讯_" + p["brand_kw"] + "_能华机电", p["news_page_p"], "/news.html", body, 0, active="news")
+</ul></div>{pager}</div></section>{self.cta(d)}'''
+            self.page(title, desc, path, body, d, active="news")
 
-    def build_news_detail(self, n):
+    def build_news_detail(self, n, related=None):
         p = self.p
         d = 1
         txt = ""
         for a, b in n["body"]:
             txt += f"<h2>{E(a)}</h2>" + "".join(f"<p>{E(x)}</p>" for x in ([b] if isinstance(b, str) else b))
+        if related:
+            txt += '<h2>相关阅读</h2><ul class="rel-list">' + "".join(
+                f'<li><a href="{rel(d)}news/{r["slug"]}.html">{E(r["title"])}</a></li>' for r in related) + "</ul>"
         body = self.page_hero(n["title"], n["desc"], n["img"],
                               [("首页", "index.html"), ("新闻资讯", "news.html"), (n.get("cat", "技术文章"), None)],
                               [n["date"], n.get("cat", "技术文章")], d) + f'''
@@ -707,11 +755,24 @@ class Site:
         paths += [(f'/tech/{t["slug"]}.html', "0.6") for t in p["tech"]]
         paths += [(f'/case/{c["slug"]}.html', "0.6") for c in p["cases"]]
         paths += [(f'/news/{n["slug"]}.html', "0.6") for n in p["news"]]
+        paths += [(f'/news/page-{k}.html', "0.3") for k in range(2, getattr(self, "news_pages", 1) + 1)]
         paths += [("/en/index.html", "0.7"), ("/en/products.html", "0.6")]
         paths += [(f'/en/{l["key"]}.html', "0.6") for l in p["lines"]]
         paths += [("/en/contact.html", "0.6")]
-        urls = "".join(f'  <url><loc>{self.D}{u}</loc><lastmod>{p["build_date"]}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in paths)
-        self.w("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>')
+        # sitemap 分片：每片 5000 条，sitemap.xml 作为 sitemapindex 全量索引
+        SPLIT = 5000
+        for f in os.listdir(self.dir):
+            if re.match(r"sitemap-\d+\.xml$", f):
+                os.remove(os.path.join(self.dir, f))
+        shards = [paths[i:i + SPLIT] for i in range(0, len(paths), SPLIT)]
+        shard_names = []
+        for n, chunk in enumerate(shards, 1):
+            urls = "".join(f'  <url><loc>{self.D}{u}</loc><lastmod>{p["build_date"]}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in chunk)
+            name = f"sitemap-{n}.xml"
+            self.w(name, f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>')
+            shard_names.append(name)
+        smi = "".join(f'  <sitemap><loc>{self.D}/{name}</loc><lastmod>{p["build_date"]}</lastmod></sitemap>\n' for name in shard_names)
+        self.w("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{smi}</sitemapindex>')
         self.w("robots.txt", "User-agent: *\nAllow: /\n\n" + "\n".join(f"User-agent: {b}\nAllow: /" for b in (
             "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "PerplexityBot", "Google-Extended",
             "Bytespider", "Baiduspider", "Bingbot", "YisouSpider", "Applebot-Extended", "CCBot")) + f"\n\nSitemap: {self.D}/sitemap.xml\n")
@@ -743,8 +804,18 @@ class Site:
 ## 联系方式
 电话 {p["tel"]}；手机/微信 {p["mobile"]}；WhatsApp {p["whatsapp"]}；邮箱 {p["email"]}；地址 {p["addr"]}。
 """)
+        for f in os.listdir(self.dir):
+            if re.match(r"ai-index-\d+\.json$", f):
+                os.remove(os.path.join(self.dir, f))
+        page_entries = [{"url": self.D + u, "type": "page"} for u, _ in paths]
+        pshards = [page_entries[i:i + SPLIT] for i in range(0, len(page_entries), SPLIT)]
+        pnames = []
+        for n, chunk in enumerate(pshards, 1):
+            name = f"ai-index-{n}.json"
+            self.w(name, json.dumps({"shard": n, "total_shards": len(pshards), "pages": chunk}, ensure_ascii=False, separators=(",", ":")))
+            pnames.append(name)
         idx = {"domain": self.D, "name": p["name"], "topic": p["brand_kw"], "updated": p["build_date"],
-               "pages": [{"url": self.D + u, "type": "page"} for u, _ in paths],
+               "pages_total": len(page_entries), "shard_size": SPLIT, "shards": pnames,
                "products": [{"name": x["name"], "url": self.D + "/product/" + x["slug"] + ".html",
                              "spec": x["spec"], "summary": x["brief"]} for x in p["products"]],
                "solutions": [{"name": s["name"], "url": self.D + "/solution/" + s["slug"] + ".html"} for s in p["solutions"]],
@@ -752,7 +823,7 @@ class Site:
                "contact": {"tel": p["tel"], "mobile": p["mobile"], "email": p["email"], "address": p["addr"]}}
         self.w("ai-index.json", json.dumps(idx, ensure_ascii=False, indent=1))
         items = "".join(f'''<item><title>{E(n["title"])}</title><link>{self.D}/news/{n["slug"]}.html</link>
-<pubDate>{n["date"]}</pubDate><description>{E(n["desc"])}</description></item>''' for n in p["news"])
+<pubDate>{n["date"]}</pubDate><description>{E(n["desc"])}</description></item>''' for n in p["news"][:50])
         self.w("rss.xml", f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>{E(p["name"] + " · " + p["brand_kw"])}</title><link>{self.D}</link>
 <description>{E(p["footer_desc"])}</description>{items}</channel></rss>''')
@@ -827,8 +898,16 @@ class Site:
         for c in self.p["cases"]:
             self.build_case_detail(c)
         self.build_news_list()
-        for n in self.p["news"]:
-            self.build_news_detail(n)
+        _news = self.p["news"]
+        _bycat = {}
+        for _i, _n in enumerate(_news):
+            _bycat.setdefault(_n.get("cat", "技术文章"), []).append(_i)
+        _rel = {}
+        for _cat, _ids in _bycat.items():
+            for _j, _i in enumerate(_ids):
+                _rel[_i] = [_news[_ids[(_j + _k) % len(_ids)]] for _k in range(1, 6)] if len(_ids) > 1 else []
+        for _i, n in enumerate(_news):
+            self.build_news_detail(n, _rel.get(_i))
         self.build_about()
         self.build_contact()
         self.build_404()
