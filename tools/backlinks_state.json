@@ -20,5 +20,16 @@
   },
   "ok_count": 1,
   "try_count": 1
+ },
+ "Jayde (Free listing)": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": true,
+   "code": 200,
+   "final": "https://www.jayde.com/landing.html",
+   "status": null
+  },
+  "ok_count": 1,
+  "try_count": 1
  }
 }
