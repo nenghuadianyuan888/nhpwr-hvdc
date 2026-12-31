@@ -1,2 +1,10 @@
-https://hvdc.nhpwr.com/news/q-hvdc-600kw-config.html
-https://hvdc.nhpwr.com/news/q-hvdc-1mw-retrofit.html
+https://hvdc.nhpwr.com/news/q-inverter-5kva-monitor.html
+https://hvdc.nhpwr.com/news/q-dcdc-48v-100kw.html
+https://hvdc.nhpwr.com/news/q-336v-telecom-upgrade.html
+https://hvdc.nhpwr.com/news/q-hvdc-insulation-fault.html
+https://hvdc.nhpwr.com/news/q-panama-10kv.html
+https://hvdc.nhpwr.com/news/q-ai-rack-100kw.html
+https://hvdc.nhpwr.com/news/q-edge-200kw.html
+https://hvdc.nhpwr.com/news/q-hvdc-monitor-upgrade.html
+https://hvdc.nhpwr.com/news/q-hvdc-efficiency-actual.html
+https://hvdc.nhpwr.com/news/q-hvdc-battery-reuse.html

@@ -1,12 +1,26 @@
 {
  "published": [
+  "q-336v-telecom-upgrade",
+  "q-ai-rack-100kw",
+  "q-dcdc-48v-100kw",
+  "q-edge-200kw",
   "q-hvdc-1mw-retrofit",
-  "q-hvdc-600kw-config"
+  "q-hvdc-600kw-config",
+  "q-hvdc-battery-reuse",
+  "q-hvdc-efficiency-actual",
+  "q-hvdc-insulation-fault",
+  "q-hvdc-monitor-upgrade",
+  "q-inverter-5kva-monitor",
+  "q-panama-10kv"
  ],
  "dates": [
   {
    "date": "2026-12-31",
    "count": 2
+  },
+  {
+   "date": "2026-12-31",
+   "count": 10
   }
  ]
 }

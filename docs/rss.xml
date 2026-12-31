@@ -15,4 +15,14 @@
 <pubDate>2026-12-31</pubDate><description>整理 HVDC 系统日常巡检项目、常见告警原因与处理方法。</description></item><item><title>海外数据中心项目采购HVDC电源需要注意什么</title><link>https://hvdc.nhpwr.com/news/n-20261231-overseas.html</link>
 <pubDate>2026-12-31</pubDate><description>从电压制式、认证、资料语言、包装与交期五个方面说明出口项目的注意事项。</description></item><item><title>600kW数据中心HVDC系统配置清单：模块、电池与列头柜</title><link>https://hvdc.nhpwr.com/news/q-hvdc-600kw-config.html</link>
 <pubDate>2026-12-31</pubDate><description>以600kW IT负载为例，给出整流模块数量、电池组配置与列头柜出线的完整配置清单。</description></item><item><title>1MW机房UPS改HVDC：改造前后电费对比测算</title><link>https://hvdc.nhpwr.com/news/q-hvdc-1mw-retrofit.html</link>
-<pubDate>2026-12-31</pubDate><description>以1MW机房为例，测算UPS改HVDC前后的年用电量、电费与投资回收期。</description></item></channel></rss>
+<pubDate>2026-12-31</pubDate><description>以1MW机房为例，测算UPS改HVDC前后的年用电量、电费与投资回收期。</description></item><item><title>机房监控与安防系统用240V单相逆变电源如何配置</title><link>https://hvdc.nhpwr.com/news/q-inverter-5kva-monitor.html</link>
+<pubDate>2026-12-31</pubDate><description>以监控、门禁、应急照明合计4kW的机房为例，说明240V单相逆变电源的容量与冗余配置。</description></item><item><title>100kW 48V通信负载的DC-DC配置：10kW模块并机方案</title><link>https://hvdc.nhpwr.com/news/q-dcdc-48v-100kw.html</link>
+<pubDate>2026-12-31</pubDate><description>以100kW 48V通信设备负载为例，说明240V转48V DC-DC模块的并机数量、配电与监控。</description></item><item><title>336V高压直流系统在通信机房的割接步骤</title><link>https://hvdc.nhpwr.com/news/q-336v-telecom-upgrade.html</link>
+<pubDate>2026-12-31</pubDate><description>分六步说明通信机房从-48V开关电源升级为336V HVDC的割接流程。</description></item><item><title>HVDC系统绝缘低告警怎么排查：分步定位法</title><link>https://hvdc.nhpwr.com/news/q-hvdc-insulation-fault.html</link>
+<pubDate>2026-12-31</pubDate><description>介绍直流不接地系统绝缘低告警的排查流程与常见原因。</description></item><item><title>巴拿马电源10kV直转240V直流：适用条件与配置要点</title><link>https://hvdc.nhpwr.com/news/q-panama-10kv.html</link>
+<pubDate>2026-12-31</pubDate><description>说明巴拿马电源的适用条件、单套2.4MW配置方式与中压进线要求。</description></item><item><title>单柜100kW智算机柜供电：240V HVDC怎么配</title><link>https://hvdc.nhpwr.com/news/q-ai-rack-100kw.html</link>
+<pubDate>2026-12-31</pubDate><description>以单柜100kW的智算机柜为例，说明240V HVDC母线电流、机柜DC-DC与配电配置。</description></item><item><title>200kW边缘数据中心供电：一体化HVDC电源柜怎么选</title><link>https://hvdc.nhpwr.com/news/q-edge-200kw.html</link>
+<pubDate>2026-12-31</pubDate><description>面向无人值守边缘节点，说明200kW一体化HVDC电源柜的配置与远程监控。</description></item><item><title>老HVDC系统加装绝缘监测与电池巡检：实施要点</title><link>https://hvdc.nhpwr.com/news/q-hvdc-monitor-upgrade.html</link>
+<pubDate>2026-12-31</pubDate><description>说明已建HVDC系统加装绝缘监测仪与电池巡检仪的接线与调试。</description></item><item><title>HVDC系统效率实测：如何做一次带载效率测试</title><link>https://hvdc.nhpwr.com/news/q-hvdc-efficiency-actual.html</link>
+<pubDate>2026-12-31</pubDate><description>介绍HVDC系统带载效率测试的测点、仪器与计算方式。</description></item><item><title>UPS改HVDC时原电池组能否复用：判断三要素</title><link>https://hvdc.nhpwr.com/news/q-hvdc-battery-reuse.html</link>
+<pubDate>2026-12-31</pubDate><description>从节数、浮充电压与健康状态三方面判断原电池能否继续用于HVDC系统。</description></item></channel></rss>
