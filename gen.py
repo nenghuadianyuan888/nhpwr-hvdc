@@ -574,23 +574,48 @@ class Site:
         p = self.p
         def en_page(path, title, desc, body, active=""):
             nav = "".join(f'<a href="{h}"{" class=\"on\"" if k==active else ""}>{t}</a>' for h, t, k in p["en_nav"])
+            en_titles = {"index": "Data Center HVDC Power Supply Manufacturer", "products": "Data Center Power Products", "contact": "Contact Us"}
+            en_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": self.p["name_en"], "alternateName": self.p["name"], "url": self.D + "/en/index.html", "logo": self.D + "/assets/img/logo.svg", "telephone": "+86-531-68684888", "email": self.p["email"], "address": {"@type": "PostalAddress", "streetAddress": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-tech Zone", "addressLocality": "Jinan", "addressRegion": "Shandong", "addressCountry": "CN"}}, ensure_ascii=False)
+            en_wp = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": self.D + path, "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": self.p["brand_en"], "url": self.D + "/en/index.html"}}, ensure_ascii=False)
             doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
+<meta name="keywords" content="data center HVDC power supply, 240V HVDC rectifier, 336V HVDC system, DC-AC inverter, DC-DC converter, Panama power, HVDC power manufacturer">
 <link rel="canonical" href="{self.D}{path}">
 <link rel="alternate" hreflang="zh-CN" href="{self.D}/index.html">
 <link rel="alternate" hreflang="en" href="{self.D}{path}">
+<link rel="alternate" hreflang="x-default" href="{self.D}/index.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{E(self.p["name_en"])}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{self.D}{path}">
 <meta property="og:image" content="{self.D}/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{self.D}/assets/img/og.jpg">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/site.css"><link rel="stylesheet" href="../assets/css/theme.css">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap">
+<script type="application/ld+json">{en_ld}</script>
+<script type="application/ld+json">{en_wp}</script>
 </head><body>
 <div class="topbar"><div class="wrap"><div class="tb-l"><span><i class="dot"></i>Data Center HVDC Power · Jinan, China</span></div>
 <div class="tb-r"><a href="tel:{p["tel"]}">{p["tel"]}</a><a href="mailto:{p["email"]}">{p["email"]}</a><a class="lang" href="../index.html">中文</a></div></div></div>
 <header class="header"><div class="wrap"><a class="logo" href="index.html"><svg class="logo-mark" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="6" fill="#1657B8"/><path d="M12 34V14h5.6l8.4 12.6V14H32v20h-5.6L18 21.4V34z" fill="#fff"/><rect x="12" y="37" width="24" height="2.6" fill="#E8752A"/></svg><span class="logo-txt"><strong>NENGHUA POWER</strong><span>HVDC · INVERTER · DC-DC</span></span></a>
 <nav class="nav">{nav}</nav></div></header>
 <main class="main">{body}</main>
-<footer class="footer"><div class="wrap"><div class="ft-bot"><span>© {p["year"]} {p["name_en"]}</span><span>Tel +86 531 6868 4888 · Mobile/WeChat/WhatsApp +86 187 6644 6695 · {p["email"]} · <a href="../index.html">中文站</a></span></div></div></footer></body></html>'''
+<footer class="footer"><div class="wrap"><div class="ft-top" style="display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px">
+<div><h4>NENGHUA POWER · Jinan Nenghua Electromechanical Equipment Co., Ltd.</h4><p>Data center HVDC power supplies (240V/336V), DC-AC inverters and DC-DC converters. Factory in Jinan, Shandong, China.</p><p>Tel: +86 531 6868 4888 · Mobile/WeChat/WhatsApp: +86 187 6644 6695 · {p["email"]}</p></div>
+<div><h4>Index</h4><ul><li><a href="../sitemap.xml">sitemap.xml</a></li><li><a href="../robots.txt">robots.txt</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../ai-index.json">AI index</a></li><li><a href="../rss.xml">RSS</a></li></ul></div>
+<div><h4>WeChat</h4><img src="../assets/img/qr-wechat.jpg" alt="WeChat QR code" style="width:120px;border-radius:4px"><p style="font-size:13px;margin-top:6px">WeChat / WhatsApp +86 187 6644 6695</p></div></div>
+<div class="ft-bot"><span>© {p["year"]} {p["name_en"]}</span><span>Tel +86 531 6868 4888 · Mobile/WeChat/WhatsApp +86 187 6644 6695 · {p["email"]} · <a href="../index.html">中文站</a></span></div></div></footer>
+<div class="service" id="service">
+  <a class="sbtn acc" href="contact.html"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Quote</a>
+  <a class="sbtn" href="tel:{p["tel"]}"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 6c0-1 1-2 2-2z"/></svg>Tel</a>
+  <button class="sbtn" id="wxbtn"><svg viewBox="0 0 24 24"><path d="M9 4C5 4 2 6.7 2 10c0 2 1.2 3.7 3 4.8L4.5 17 7 15.6c.6.2 1.3.3 2 .3 3.9 0 7-2.6 7-5.9S12.9 4 9 4z"/></svg>WeChat</button>
+  <a class="sbtn" href="https://wa.me/8618766446695" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WA</a>
+  <div class="pop" id="wxpop"><b>WeChat · +86 187 6644 6695</b><img src="../assets/img/qr-wechat.jpg" alt="WeChat QR code"><p>Scan to add us. Send capacity and site conditions for a selection proposal.</p></div>
+</div><button class="to-top" id="totop" aria-label="Back to top">↑</button>
+<script>(function(){{var w=document.getElementById('wxbtn'),p=document.getElementById('wxpop');if(w)w.addEventListener('click',function(e){{e.preventDefault();p.classList.toggle('show')}});document.addEventListener('click',function(e){{if(p&&p.classList.contains('show')&&!p.contains(e.target)&&!w.contains(e.target))p.classList.remove('show')}});var t=document.getElementById('totop');if(t)t.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}})}});}})();</script>
+</body></html>'''
             self.w(path, doc)
 
         en_cards = "".join(f'''<article class="p-card"><div class="fig"><img src="../assets/img/products/{x["img"]}" alt="{E(x["en"])}" loading="lazy"></div>
