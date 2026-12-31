@@ -75,5 +75,19 @@
   "url": "https://llmslist.com/submit",
   "status": "submitted_pending_review",
   "note": "POST https://api.llmslist.com/api/sites 返回 201；id 6b365bf99208d161536e9d68"
+ },
+ {
+  "name": "GitHub Profile README",
+  "date": "2026-12-31",
+  "url": "https://github.com/nenghuadianyuan888",
+  "status": "published",
+  "note": "新建仓库 nenghuadianyuan888/nenghuadianyuan888（profile README）并推送 README，个人主页已渲染，含 hvdc.nhpwr.com 及产品页链接"
+ },
+ {
+  "name": "GitHub Pages hub README",
+  "date": "2026-12-31",
+  "url": "https://github.com/nenghuadianyuan888/nenghuadianyuan888.github.io",
+  "status": "published",
+  "note": "README 增加 hvdc.nhpwr.com 等产品站链接（commit 87973c4）"
  }
 ]
