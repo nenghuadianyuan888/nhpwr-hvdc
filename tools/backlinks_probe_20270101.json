@@ -1,0 +1,51 @@
+{
+ "date": "2027-01-01",
+ "platforms_tested": [
+  "Telegraph API",
+  "Rentry (rentry.co / rentry.org)",
+  "dpaste.org",
+  "dpaste.com",
+  "txt.fyi",
+  "write.as",
+  "controlc",
+  "pastes.io",
+  "paste.myst.rs",
+  "justpaste.it",
+  "paste.ee"
+ ],
+ "results": {
+  "telegraph": {
+   "published": 73,
+   "status": "live, link verified"
+  },
+  "rentry.org": {
+   "published": 24,
+   "status": "live"
+  },
+  "rentry.co": {
+   "published": 19,
+   "status": "live"
+  },
+  "dpaste.org": {
+   "published": 5,
+   "status": "live"
+  },
+  "dpaste.com": {
+   "published": 5,
+   "status": "live"
+  },
+  "write.as": "blocked: contentisblocked",
+  "controlc": "403 on create",
+  "pastes.io": "API 404",
+  "paste.myst.rs": "API schema changed",
+  "txt.fyi": "returns Thanks page without public URL",
+  "justpaste.it": "form token/JS required",
+  "paste.ee": "API key required"
+ },
+ "directory_probe": {
+  "candidates": 42,
+  "submit_without_captcha": 0,
+  "note": "经典目录站（phpLD/instant approval 列表）普遍带 imagehash/reCAPTCHA/turnstile 或 Cloudflare 403/连接超时，未发现可免登录纯 HTTP 自动提交的新目录；保留为人工浏览器提交候选。"
+ },
+ "ledger_total": 132
+}

@@ -89,5 +89,838 @@
   "url": "https://github.com/nenghuadianyuan888/nenghuadianyuan888.github.io",
   "status": "published",
   "note": "README 增加 hvdc.nhpwr.com 等产品站链接（commit 87973c4）"
+ },
+ {
+  "name": "Telegraph: 数据中心-240V-HVDC-供电系统选型指南-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/数据中心-240V-HVDC-供电系统选型指南-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 336V-高压直流电源在通信机房的应用-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/336V-高压直流电源在通信机房的应用-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 800V-HVDC-架构与-AI-数据中心供电趋势-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/800V-HVDC-架构与-AI-数据中心供电趋势-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 20kW40kW-HVDC-整流模块的选型与维护-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/20kW40kW-HVDC-整流模块的选型与维护-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 240V-HVDC-逆变器与-DC-DC-变换器配套方案-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/240V-HVDC-逆变器与-DC-DC-变换器配套方案-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 1kV250kV-高压直流电源的典型应用-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/1kV250kV-高压直流电源的典型应用-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 可编程直流电源在电池与器件测试中的应用-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/可编程直流电源在电池与器件测试中的应用-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 数据中心-HVDC-与-UPS-的对比分析-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/数据中心-HVDC-与-UPS-的对比分析-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 老旧机房-HVDC-改造的实施要点-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/老旧机房-HVDC-改造的实施要点-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 高压直流电源在电容充电与-electrolyzer-场景的应用-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/高压直流电源在电容充电与-electrolyzer-场景的应用-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: HVDC-电源系统监控与电池管理-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/HVDC-电源系统监控与电池管理-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: HVDC-配电柜与直流断路器选型-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/HVDC-配电柜与直流断路器选型-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 高压直流电源的安全与绝缘设计-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/高压直流电源的安全与绝缘设计-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 数据中心-HVDC-相关标准与规范概览-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/数据中心-HVDC-相关标准与规范概览-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: How-to-Select-a-240V-HVDC-Power-System-for-Data-Centers-12-3",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/How-to-Select-a-240V-HVDC-Power-System-for-Data-Centers-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 336V-HVDC-Power-Supplies-in-Telecom-Equipment-Rooms-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/336V-HVDC-Power-Supplies-in-Telecom-Equipment-Rooms-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 800V-HVDC-Architecture-for-AI-Data-Centers-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/800V-HVDC-Architecture-for-AI-Data-Centers-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: Selecting-and-Maintaining-20kW40kW-HVDC-Rectifier-Modules-12",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/Selecting-and-Maintaining-20kW40kW-HVDC-Rectifier-Modules-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 240V-HVDC-Inverters-and-DC-DC-Converters-for-Legacy-Loads-12",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/240V-HVDC-Inverters-and-DC-DC-Converters-for-Legacy-Loads-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: Typical-Applications-of-1kV-to-250kV-High-Voltage-DC-Power-S",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/Typical-Applications-of-1kV-to-250kV-High-Voltage-DC-Power-Supplies-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: Programmable-DC-Power-Supplies-for-Battery-and-Component-Tes",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/Programmable-DC-Power-Supplies-for-Battery-and-Component-Testing-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: HVDC-vs-UPS-for-Data-Center-Power-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/HVDC-vs-UPS-for-Data-Center-Power-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: Key-Points-for-Retrofitting-Legacy-Computer-Rooms-to-HVDC-12",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/Key-Points-for-Retrofitting-Legacy-Computer-Rooms-to-HVDC-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: High-Voltage-DC-Power-for-Capacitor-Charging-and-Electrolyze",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/High-Voltage-DC-Power-for-Capacitor-Charging-and-Electrolyzer-Applications-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: Monitoring-and-Battery-Management-in-HVDC-Power-Systems-12-3",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/Monitoring-and-Battery-Management-in-HVDC-Power-Systems-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: HVDC-Distribution-Cabinets-and-DC-Circuit-Breaker-Selection-",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/HVDC-Distribution-Cabinets-and-DC-Circuit-Breaker-Selection-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: Safety-and-Insulation-Design-of-High-Voltage-DC-Power-Suppli",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/Safety-and-Insulation-Design-of-High-Voltage-DC-Power-Supplies-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Telegraph: Standards-and-Specifications-for-Data-Center-HVDC-Power-12-3",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/Standards-and-Specifications-for-Data-Center-HVDC-Power-12-31",
+  "status": "live",
+  "note": "Telegraph 独立文章页，正文含 hvdc.nhpwr.com 回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-240v-system",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-240v-system",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-336v-telecom",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-336v-telecom",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-800v-ai-datacenter",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-800v-ai-datacenter",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-rectifier-module-20kw-40kw",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-rectifier-module-20kw-40kw",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-inverter-dcdc",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-inverter-dcdc",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: high-voltage-dc-power-1kv-250kv",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/high-voltage-dc-power-1kv-250kv",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: programmable-dc-power-supply",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/programmable-dc-power-supply",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-vs-ups",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-vs-ups",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-retrofit-legacy-room",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-retrofit-legacy-room",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-monitoring-battery",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-monitoring-battery",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-dc-distribution-cabinet",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-dc-distribution-cabinet",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: capacitor-charging-power-supply",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/capacitor-charging-power-supply",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: hvdc-safety-insulation",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/hvdc-safety-insulation",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: data-center-hvdc-standards",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/data-center-hvdc-standards",
+  "status": "live",
+  "note": "rentry.co 独立页面，正文含回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 25kV-150kW可调高压直流电源报价怎么算功率电压与配置清单-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/25kV-150kW可调高压直流电源报价怎么算功率电压与配置清单-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 30kV-350kW高压直流开关电源安全操作规范接地放电与联锁-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/30kV-350kW高压直流开关电源安全操作规范接地放电与联锁-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 150kV-200kW高压直流电源模块故障处理从告警到定位的步骤-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/150kV-200kW高压直流电源模块故障处理从告警到定位的步骤-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 60V-50kW电解抛光电源怎么用才安全绝缘接地与防护-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/60V-50kW电解抛光电源怎么用才安全绝缘接地与防护-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 300V-15kW大功率可编程直流电源是怎么工作的拓扑控制与保护-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/300V-15kW大功率可编程直流电源是怎么工作的拓扑控制与保护-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 140kV可编程高压直流电源配置清单主机线缆与附件-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/140kV可编程高压直流电源配置清单主机线缆与附件-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 1000V-100kW可控硅直流电源参数表逐项解读与选型含义-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/1000V-100kW可控硅直流电源参数表逐项解读与选型含义-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 550kWHVDC监控系统定制方案电压结构与协议变更要点-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/550kWHVDC监控系统定制方案电压结构与协议变更要点-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 新闻资讯第59页-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/新闻资讯第59页-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 5kV-20kW高压直流恒流电源对比分析选型差异与替代关系-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/5kV-20kW高压直流恒流电源对比分析选型差异与替代关系-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 3kV-30kW高压直流试验电源对比分析选型差异与替代关系-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/3kV-30kW高压直流试验电源对比分析选型差异与替代关系-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 100kV-500W可调高压直流电源FAQ用户最关心的8个问题-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/100kV-500W可调高压直流电源FAQ用户最关心的8个问题-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 600V-20kWIGBT直流电源效率与能耗测算一年电费多少-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/600V-20kWIGBT直流电源效率与能耗测算一年电费多少-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 吉林直流配电柜怎么接线调试步骤与检查清单-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/吉林直流配电柜怎么接线调试步骤与检查清单-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 700V-1MW直流变换器型号怎么选规格编码与配置示例-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/700V-1MW直流变换器型号怎么选规格编码与配置示例-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 15V-45kW电镀电源怎么选型从负载核算到冗余配置-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/15V-45kW电镀电源怎么选型从负载核算到冗余配置-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 70kV-3kW高压直流稳压电源装置招标采购参数书怎么写才准确-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/70kV-3kW高压直流稳压电源装置招标采购参数书怎么写才准确-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 600V-10kW直流变换器型号怎么选规格编码与配置示例-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/600V-10kW直流变换器型号怎么选规格编码与配置示例-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 150kV-20kW电子束焊接电源应用方案从负载特性到系统配置-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/150kV-20kW电子束焊接电源应用方案从负载特性到系统配置-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 700V-120kW大功率直流开关电源技术协议要点参数验收与质保-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/700V-120kW大功率直流开关电源技术协议要点参数验收与质保-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 140kV-300W可编程高压直流电源是怎么工作的拓扑控制与保护-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/140kV-300W可编程高压直流电源是怎么工作的拓扑控制与保护-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 1000V-15kW大功率恒流源常见故障与排查方法-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/1000V-15kW大功率恒流源常见故障与排查方法-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 12kV-150W高压直流稳压电源用在哪里典型工况与配套清单-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/12kV-150W高压直流稳压电源用在哪里典型工况与配套清单-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 400V-700kW碱性电解槽电源招标采购参数书怎么写才准确-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/400V-700kW碱性电解槽电源招标采购参数书怎么写才准确-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 2kW大功率直流稳压电源参数解读关键指标与测试条件-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/2kW大功率直流稳压电源参数解读关键指标与测试条件-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 120kV-1kW高压直流恒流电源对比分析选型差异与替代关系-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/120kV-1kW高压直流恒流电源对比分析选型差异与替代关系-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 30kW磁控溅射直流电源采购与验收技术协议怎么写-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/30kW磁控溅射直流电源采购与验收技术协议怎么写-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 2kV-1kW磁控溅射直流电源和同类电源有什么区别参数与场景对比-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/2kV-1kW磁控溅射直流电源和同类电源有什么区别参数与场景对比-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 300V-50kWIGBT直流电源节能分析损耗构成与年运行成本-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/300V-50kWIGBT直流电源节能分析损耗构成与年运行成本-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 40kV-450kW直流高压电源维护保养与巡检周期-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/40kV-450kW直流高压电源维护保养与巡检周期-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 20kV-25kW高压直流稳压电源规格参数怎么看额定值纹波与精度-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/20kV-25kW高压直流稳压电源规格参数怎么看额定值纹波与精度-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 800V-500kW制氢电源应用方案从负载特性到系统配置-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/800V-500kW制氢电源应用方案从负载特性到系统配置-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 12V-20kW可控硅直流电源常见问题解答选型接线与维护-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/12V-20kW可控硅直流电源常见问题解答选型接线与维护-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 36V-20kW直流变换电源报价怎么算功率电压与配置清单-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/36V-20kW直流变换电源报价怎么算功率电压与配置清单-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 深圳DC-DC电源出问题怎么查典型故障与对策-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/深圳DC-DC电源出问题怎么查典型故障与对策-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 180kW336V转48V-DC-DC电源使用问答价格交期与工况适配-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/180kW336V转48V-DC-DC电源使用问答价格交期与工况适配-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 50kV脉冲高压直流电源维护保养与巡检周期-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/50kV脉冲高压直流电源维护保养与巡检周期-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 140kV-3kW低纹波高压直流电源多少钱影响报价的6个因素-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/140kV-3kW低纹波高压直流电源多少钱影响报价的6个因素-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 40kW336V转48V-DC-DC电源保养手册清灰紧固与易损件-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/40kW336V转48V-DC-DC电源保养手册清灰紧固与易损件-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 48V-800W大功率恒流源定制方案电压结构与协议变更要点-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/48V-800W大功率恒流源定制方案电压结构与协议变更要点-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 5kV-30kW电容充电机维护保养与巡检周期-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/5kV-30kW电容充电机维护保养与巡检周期-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 5kW高校实验直流电源采购清单随机文件测试与质保-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/5kW高校实验直流电源采购清单随机文件测试与质保-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 1kV磁控溅射直流电源怎么验收出厂与到货测试项-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/1kV磁控溅射直流电源怎么验收出厂与到货测试项-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 10kV-150kW高压直流恒流电源FAQ用户最关心的8个问题-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/10kV-150kW高压直流恒流电源FAQ用户最关心的8个问题-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Telegraph: 40kV-50kW高压直流发生器技术原理变换链路与关键器件-12-31",
+  "date": "2027-01-01",
+  "url": "https://telegra.ph/40kV-50kW高压直流发生器技术原理变换链路与关键器件-12-31",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Rentry: y5zmozdr",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/y5zmozdr",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: n7s9q8mo",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/n7s9q8mo",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: 26kzfx2a",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/26kzfx2a",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: orsmr7wy",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/orsmr7wy",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: xwcdtfyx",
+  "date": "2027-01-01",
+  "url": "https://rentry.co/xwcdtfyx",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: tance4k6",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/tance4k6",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: i7xnw63h",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/i7xnw63h",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: dtnzbowr",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/dtnzbowr",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: oadn9cvt",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/oadn9cvt",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: ceawaqab",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/ceawaqab",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: xnmtxcfa",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/xnmtxcfa",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: 3652dftt",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/3652dftt",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: 254rszus",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/254rszus",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: sf9kmtd5",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/sf9kmtd5",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: 9oroxitg",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/9oroxitg",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: ew4equev",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/ew4equev",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: wfui3ive",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/wfui3ive",
+  "status": "live",
+  "note": "2027-01-01 自动批量发布，正文含回链（已验证）"
+ },
+ {
+  "name": "dpaste.org",
+  "date": "2027-01-01",
+  "url": "https://dpaste.org/W1kuB",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.com",
+  "date": "2027-01-01",
+  "url": "https://dpaste.com/44YPTNSTX",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.org",
+  "date": "2027-01-01",
+  "url": "https://dpaste.org/BfN57",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.com",
+  "date": "2027-01-01",
+  "url": "https://dpaste.com/6S6WKWVZT",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.org",
+  "date": "2027-01-01",
+  "url": "https://dpaste.org/WYO3r",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.com",
+  "date": "2027-01-01",
+  "url": "https://dpaste.com/56QMBXJEM",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.org",
+  "date": "2027-01-01",
+  "url": "https://dpaste.org/kssOG",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.com",
+  "date": "2027-01-01",
+  "url": "https://dpaste.com/8C8GPQZ5R",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.org",
+  "date": "2027-01-01",
+  "url": "https://dpaste.org/KjA6E",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "dpaste.com",
+  "date": "2027-01-01",
+  "url": "https://dpaste.com/F68798LL7",
+  "status": "live",
+  "note": "dpaste 粘贴页含官网回链（已验证）"
+ },
+ {
+  "name": "Rentry: DC Distribution Cabinets and Circuit Breaker Selection",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/q79ty83o",
+  "status": "live",
+  "note": "2027-01-01 自动补充发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: Safety and Insulation Design of High Voltage DC Supplies",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/6uihmwsw",
+  "status": "live",
+  "note": "2027-01-01 自动补充发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: Standards for Data Center HVDC Power",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/x9pm84x8",
+  "status": "live",
+  "note": "2027-01-01 自动补充发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: Capacitor Charging Power Supplies for Pulsed Power",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/xn8akyea",
+  "status": "live",
+  "note": "2027-01-01 自动补充发布，正文含回链（已验证）"
+ },
+ {
+  "name": "Rentry: Electrolyzer Power Supplies High Current DC Rectifiers",
+  "date": "2027-01-01",
+  "url": "https://rentry.org/4pftmweu",
+  "status": "live",
+  "note": "2027-01-01 自动补充发布，正文含回链（已验证）"
  }
 ]
