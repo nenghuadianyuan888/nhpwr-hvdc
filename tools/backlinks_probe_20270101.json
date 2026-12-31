@@ -47,5 +47,45 @@
   "submit_without_captcha": 0,
   "note": "经典目录站（phpLD/instant approval 列表）普遍带 imagehash/reCAPTCHA/turnstile 或 Cloudflare 403/连接超时，未发现可免登录纯 HTTP 自动提交的新目录；保留为人工浏览器提交候选。"
  },
- "ledger_total": 132
+ "ledger_total": 132,
+ "wave2_20270101": {
+  "new_platform_found": "graph.org（Telegraph 镜像，API https://api.graph.org/createPage，独立 token；meta robots=index,follow，可无限建页）",
+  "published": {
+   "graph.org": 99,
+   "telegra.ph": 40
+  },
+  "indexability_check": {
+   "index_follow": [
+    "telegra.ph",
+    "graph.org",
+    "dpaste.com",
+    "envs.sh"
+   ],
+   "noindex_skip": [
+    "rentry.co",
+    "rentry.org",
+    "dpaste.org",
+    "anonpaste.com",
+    "pastr.xditya.me",
+    "pastebin.ai"
+   ]
+  },
+  "platforms_tested_not_usable": [
+   "pastes.dev（前端渲染，HTML 无回链）",
+   "nullpaste.org（当日过期且 HTML 无回链）",
+   "temp.sh（HTML 无回链）",
+   "paste.opensuse.org（API 路径 404）",
+   "ix.io/c-net（回显为空或非页面）",
+   "shrib.com（JS 提交无直链）",
+   "pastebin.pl（需 key）",
+   "write.as（contentisblocked）",
+   "justpaste.it（需 JS）",
+   "controlc（403）"
+  ],
+  "rate_limits": {
+   "graph.org": "连续发布约 100 页后出现 FLOOD_WAIT（约 55 分钟），需分批+退避",
+   "rentry.co/org": "429 e051，单 IP 限速，约 20s 以上/篇"
+  },
+  "ledger_total": 271
+ }
 }
