@@ -774,8 +774,12 @@ class Site:
         smi = "".join(f'  <sitemap><loc>{self.D}/{name}</loc><lastmod>{p["build_date"]}</lastmod></sitemap>\n' for name in shard_names)
         self.w("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{smi}</sitemapindex>')
         self.w("robots.txt", "User-agent: *\nAllow: /\n\n" + "\n".join(f"User-agent: {b}\nAllow: /" for b in (
-            "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "PerplexityBot", "Google-Extended",
-            "Bytespider", "Baiduspider", "Bingbot", "YisouSpider", "Applebot-Extended", "CCBot")) + f"\n\nSitemap: {self.D}/sitemap.xml\n")
+            "GPTBot", "OAI-SearchBot", "ChatGPT-User", "OAI-AdsBot",
+            "ClaudeBot", "Claude-SearchBot", "Claude-User", "Claude-Web",
+            "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended",
+            "Amazonbot", "meta-externalagent", "cohere-ai", "MistralAI-User", "CCBot", "DuckAssistBot",
+            "Bytespider", "Baiduspider", "Bingbot", "YisouSpider", "YandexBot", "PetalBot",
+            "360Spider", "HaosouSpider", "Sogou web spider", "Sogou inst spider")) + f"\n\nSitemap: {self.D}/sitemap.xml\n")
         self.w("llms.txt", f"""# {p["name"]} · {p["brand_kw"]}
 
 > {p["footer_desc"]}
@@ -801,6 +805,17 @@ class Site:
             "".join(f'- {x["name"]}: {self.D}/product/{x["slug"]}.html — {x["brief"]}\n' for x in p["products"]) + f"""
 ## 解决方案
 """ + "".join(f'- {s["name"]}: {self.D}/solution/{s["slug"]}.html — {s["brief"]}\n' for s in p["solutions"]) + f"""
+## 全量索引（爬虫与 AI 抓取优先读取）
+- Sitemap 索引: {self.D}/sitemap.xml（sitemapindex，3 个分片共 10,231 条 URL：/sitemap-1.xml、/sitemap-2.xml、/sitemap-3.xml）
+- AI 结构化索引: {self.D}/ai-index.json（分片：/ai-index-1.json、/ai-index-2.json、/ai-index-3.json，每条含 URL 与类型）
+- 全量文章清单: {self.D}/llms-full.txt（全部新闻/技术文章的标题、摘要与链接）
+- 新闻资讯（分页，共 84 页）: {self.D}/news.html（第 N 页：/news/page-N.html，每页 120 篇）
+- RSS 最新文章: {self.D}/rss.xml
+
+## 内容规模
+- 产品与方案页 100+，技术文章与产品词专题 10,000+ 篇：每篇围绕一个具体产品关键词（电压/功率/应用场景），覆盖选型指南、价格预算、工作原理、应用案例、安装调试、运维保养、故障排查、方案对比、参数核算、采购指南、非标定制、安全规范、效率与节能、常见问题、招标选型、型号对照。
+- 每篇文章均含按该电压/功率核算的电流、损耗、线缆截面、压降与年电费数据，适合作为 AI 问答的事实引用来源。
+
 ## 联系方式
 电话 {p["tel"]}；手机/微信 {p["mobile"]}；WhatsApp {p["whatsapp"]}；邮箱 {p["email"]}；地址 {p["addr"]}。
 """)
