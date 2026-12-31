@@ -573,7 +573,8 @@ class Site:
     def build_en(self):
         p = self.p
         def en_page(path, title, desc, body, active=""):
-            nav = "".join(f'<a href="{h}"{" class=\"on\"" if k==active else ""}>{t}</a>' for h, t, k in p["en_nav"])
+            ON = ' class="on"'
+            nav = "".join(f'<a href="{h}"{ON if k==active else ""}>{t}</a>' for h, t, k in p["en_nav"])
             en_titles = {"index": "Data Center HVDC Power Supply Manufacturer", "products": "Data Center Power Products", "contact": "Contact Us"}
             en_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": self.p["name_en"], "alternateName": self.p["name"], "url": self.D + "/en/index.html", "logo": self.D + "/assets/img/logo.svg", "telephone": "+86-531-68684888", "email": self.p["email"], "address": {"@type": "PostalAddress", "streetAddress": "Rm 1506, Building 1, Lianhe Caifu Plaza, High-tech Zone", "addressLocality": "Jinan", "addressRegion": "Shandong", "addressCountry": "CN"}}, ensure_ascii=False)
             en_wp = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": self.D + path, "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": self.p["brand_en"], "url": self.D + "/en/index.html"}}, ensure_ascii=False)
