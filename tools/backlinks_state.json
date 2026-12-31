@@ -1,0 +1,47 @@
+{
+ "DevElif": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP Error 400: Bad Request"
+  },
+  "ok_count": 0,
+  "try_count": 1
+ },
+ "TerraLink": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "ok_count": 0,
+  "try_count": 1
+ },
+ "Zearches": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP Error 406: Not Acceptable"
+  },
+  "ok_count": 0,
+  "try_count": 1
+ },
+ "MeWebLink": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP Error 406: Not Acceptable"
+  },
+  "ok_count": 0,
+  "try_count": 1
+ },
+ "ChipJourney": {
+  "last_date": "2026-12-31",
+  "last_result": {
+   "ok": false,
+   "error": "HTTP Error 406: Not Acceptable"
+  },
+  "ok_count": 0,
+  "try_count": 1
+ }
+}
