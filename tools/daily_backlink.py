@@ -16,7 +16,7 @@ SITE = {
     "url": "https://hvdc.nhpwr.com/",
     "name": "Nenghua HVDC Power",
     "title": "Nenghua Data Center HVDC Power",
-    "desc": "Jinan Nenghua is a factory-direct manufacturer of data center HVDC power systems (240V/336V), DC-AC inverters and DC-DC converters for hyperscale, colocation and edge data centers in China and worldwide.",
+    "desc": "Jinan Nenghua manufactures data center HVDC power systems (240V/336V), DC-AC inverters and DC-DC converters for hyperscale, colocation and edge data centers, supplying HVDC rectifier modules, Panama power, DC distribution cabinets and monitoring.",
     "full_description": (
         "Jinan Nenghua Electromechanical Equipment Co., Ltd. is a factory-direct manufacturer of data center power equipment in Jinan, China. "
         "The product range covers 240V and 336V HVDC power systems (300kW to 2.4MW), hot-swap rectifier modules from 10kW to 40kW with 96.5-97.5% efficiency, "
