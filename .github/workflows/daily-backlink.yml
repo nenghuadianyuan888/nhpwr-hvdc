@@ -12,5 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - name: Submit to free directories & ping Bing
+      - name: Submit to free directories & IndexNow push
+        env:
+          INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
         run: python3 tools/daily_backlink.py

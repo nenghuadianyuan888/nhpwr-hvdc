@@ -1,9 +1,9 @@
-# 济南能华机电设备有限公司 · 数据中心HVDC高压直流电源
+# 济南能华机电设备有限公司 · 高压直流电源
 
-> 济南能华机电设备有限公司专注数据中心HVDC高压直流电源、数据中心逆变电源、数据中心DC-DC电源的研发制造，覆盖240V/336V直流供电系统、整流模块、直流配电柜与监控系统，支持UPS改造与定制。
+> 济南能华机电设备有限公司专注高压直流电源研发制造，产品覆盖数据中心HVDC（240V/336V/800V）、大功率高压直流电源（10kW–1MW）、高压与特高压直流电源（1kV–250kV）、可编程高压直流电源及非标定制，服务数据中心、制氢、电镀、科研与老化测试。
 
 ## 站点定位
-https://hvdc.nhpwr.com 是济南能华机电设备有限公司面向数据中心 HVDC 高压直流供电的产品与技术站，覆盖数据中心HVDC高压直流电源、数据中心逆变电源、数据中心DC-DC电源三条产品线，以及新建与改造解决方案、行业应用、技术文章与常见问题。
+https://hvdc.nhpwr.com 是济南能华机电设备有限公司的高压直流电源产品与技术站，覆盖数据中心 HVDC（240V/336V/800V）、逆变电源、DC-DC 电源、大功率高压直流电源、高压与特高压直流电源（1kV–250kV）、可编程高压直流电源及非标定制，以及数据中心、制氢、电镀、电容充电、实验室与老化测试解决方案、技术文章与常见问题。
 
 ## 主要栏目
 - 产品中心: https://hvdc.nhpwr.com/product.html
@@ -22,6 +22,10 @@ https://hvdc.nhpwr.com 是济南能华机电设备有限公司面向数据中心
 - 数据中心HVDC高压直流电源: https://hvdc.nhpwr.com/product/hvdc.html — 240V/336V 高压直流供电系统、整流模块、巴拿马电源、直流配电柜与监控，模块 N+1 冗余、电池直挂。
 - 数据中心逆变电源: https://hvdc.nhpwr.com/product/inverter.html — 把 HVDC 直流母线转换为 220V 单相或 380V 三相交流，用于机房存量 AC 设备、监控安防与老旧服务器供电。
 - 数据中心DC-DC电源: https://hvdc.nhpwr.com/product/dcdc.html — 把 240V/336V 高压直流转换为 48V、24V、12V 直流，用于通信设备、服务器辅助电源与机柜内分布式供电。
+- 大功率高压直流电源: https://hvdc.nhpwr.com/product/high-power.html — 三相380V输入工业大功率直流电源，恒压恒流、多机并联、强制风冷或水冷，适用于电解水制氢、电镀、电解、工业加热与老化测试。
+- 高压与特高压直流电源: https://hvdc.nhpwr.com/product/hv-power.html — 1kV–250kV 高压/特高压直流电源，低纹波、高稳定度，正负极性可选，适用于科研、耐压测试、加速器、电子束与电容充电。
+- 可编程高压直流电源: https://hvdc.nhpwr.com/product/programmable.html — 0–1000V 可调、恒压恒流的高压直流电源，支持本地/模拟/数字控制，适用于实验室、ATE 测试、老化产线与自动化集成。
+- 定制高压直流电源: https://hvdc.nhpwr.com/product/custom-power.html — 非标高压直流电源定制：按电压、电流、结构、冷却、环境与通讯协议开发，支持 OEM/ODM、样机验证与小批到量产。
 - 240V高压直流供电系统: https://hvdc.nhpwr.com/product/hvdc-240-system.html — 模块化 240V HVDC 供电系统，整流模块 N+1 冗余、电池直挂直流母线，适用于新建与改造数据中心。
 - 336V高压直流供电系统: https://hvdc.nhpwr.com/product/hvdc-336-system.html — 面向运营商机房的 336V HVDC 系统，母线电压更高、线路损耗更低，配套 336V 整流模块与 336V 转 48V DC-DC。
 - HVDC整流模块: https://hvdc.nhpwr.com/product/hvdc-rectifier-module.html — 240V/336V 高压直流整流模块，10~40kW 热插拔，效率最高 97.5%（设计目标），用于系统扩容与备件替换。
@@ -46,6 +50,15 @@ https://hvdc.nhpwr.com 是济南能华机电设备有限公司面向数据中心
 - 240V转48V 5kW DC-DC电源: https://hvdc.nhpwr.com/product/dcdc-240v-48v-5kw.html — 240V 直流转 48V 直流 5kW DC-DC 电源模块，输出 104A，效率 96%~97%，支持均流并机 N+1，用于通信设备与服务器 48V 母线。
 - 240V转48V 10kW DC-DC电源: https://hvdc.nhpwr.com/product/dcdc-240v-48v-10kw.html — 240V 直流转 48V 直流 10kW DC-DC 电源，输出 208A，效率 96%~97%，19 英寸 2U 结构，支持并机 N+1，用于大功率 48V 通信与服务器负载。
 - 336V转48V 10kW DC-DC电源: https://hvdc.nhpwr.com/product/dcdc-336v-48v-10kw.html — 336V 直流转 48V 直流 10kW DC-DC 电源，输出 208A，效率 96.5%~97%，用于运营商 336V HVDC 机房的 -48V 通信设备供电。
+- 800V HVDC电源系统（AI数据中心）: https://hvdc.nhpwr.com/product/hvdc-800-system.html — 面向 AI 智算中心高密机柜的 800V HVDC 电源系统，整流柜与电源架模块化扩容，支持 N+1 冗余与 ±400V 双极方案。
+- 大功率可编程直流电源（30kW–100kW）: https://hvdc.nhpwr.com/product/high-power-programmable-dc.html — 30kW–100kW 大功率可编程直流电源，宽范围输出、恒压恒流、支持 RS485/CAN/Modbus 控制，适用于电机电驱测试、电池包测试与老化产线。
+- 电解水制氢电源: https://hvdc.nhpwr.com/product/electrolyzer-power.html — 面向碱性/PEM电解槽的制氢整流电源，恒流控制、低纹波输出、多机并联，支持新能源波动输入与远程监控。
+- 工业大电流整流柜: https://hvdc.nhpwr.com/product/electroplating-rectifier.html — 面向电镀、电解、阳极氧化与污水处理的大电流整流柜，恒流恒压控制、可选换向与多段程序，风冷/水冷结构。
+- 1kV–250kV特高压直流电源: https://hvdc.nhpwr.com/product/hvdc-1kv-250kv.html — 1kV–250kV 高压/特高压直流电源，低纹波、高稳定度，正负极性可选，具备电弧与过压过流保护，适用于科研、耐压测试、加速器与电子束。
+- 电容充电高压直流电源: https://hvdc.nhpwr.com/product/capacitor-charging-power.html — 电容充电高压直流电源，支持恒流快充、电压闭环与打火保护，适用于脉冲功率、激光器、电磁发射与科研实验。
+- 0–1000V可编程高压直流电源: https://hvdc.nhpwr.com/product/programmable-dc-0-1000v.html — 0–1000V 连续可调的可编程高压直流电源，1kW–30kW，恒压恒流、低纹波、支持 RS485/CAN 控制，适用于实验室与通用工业测试。
+- 机架式可编程直流电源（1kW–6kW）: https://hvdc.nhpwr.com/product/rack-programmable-dc.html — 1U/2U 机架式可编程直流电源，1kW–6kW，0–1500V 输出，CV/CC、RS485/LAN 控制，适用于实验室、ATE 机柜与系统集成。
+- 非标定制高压直流电源: https://hvdc.nhpwr.com/product/custom-hvdc-power.html — 非标高压直流电源定制：电压、电流、结构、冷却、环境与通讯协议按项目开发，支持 OEM/ODM、样机验证与小批到量产。
 
 ## 解决方案
 - 超大规模IDC HVDC供电方案: https://hvdc.nhpwr.com/solution/hyperscale-idc.html — 面向超大规模与在建园区数据中心，从 10kV 进线到机柜末端直流配电的整链路方案，减少变换环节、提高效率与扩容弹性。
@@ -56,6 +69,12 @@ https://hvdc.nhpwr.com 是济南能华机电设备有限公司面向数据中心
 - 液冷数据中心供电方案: https://hvdc.nhpwr.com/solution/liquid-cooled-dc.html — 液冷机柜功率密度高、局部温度高，供电设备需耐高温并按液冷机房布局分区布置。
 - 通信机房/5G基站HVDC改造方案: https://hvdc.nhpwr.com/solution/telecom-room.html — 通信机房由传统 -48V 开关电源升级为 336V/240V HVDC，再经 DC-DC 给通信设备供电，减少变换级数。
 - 海外数据中心与出口项目供电方案: https://hvdc.nhpwr.com/solution/overseas.html — 面向东南亚、中东、欧洲等海外项目，提供英文资料、CE 认证与按当地电压制式定制的 HVDC/逆变/DC-DC 方案。
+- 数据中心800V HVDC供电方案: https://hvdc.nhpwr.com/solution/data-center-800v-hvdc.html — 面向 AI 智算中心高密机柜的 800V HVDC 供电方案：800V 整流柜、直流母线、直流配电与机柜级 DC-DC，支持 ±400V 双极路线。
+- 电解水制氢电源方案: https://hvdc.nhpwr.com/solution/hydrogen-electrolyzer-power.html — 面向碱性/PEM电解槽的制氢电源方案：整流电源选型、低纹波控制、多机并联、新能源耦合与监控。
+- 电镀与表面处理电源方案: https://hvdc.nhpwr.com/solution/electroplating-power-solution.html — 电镀、阳极氧化与电解工艺的直流电源方案：恒流控制、低纹波、换向与多段程序，覆盖挂镀、滚镀、硬质氧化与污水处理。
+- 电容充电与脉冲功率方案: https://hvdc.nhpwr.com/solution/capacitor-charging-pulse-power.html — 电容充电与脉冲功率系统高压供电方案：能量与充电时间计算、恒流充电、打火保护与系统集成。
+- 实验室与检测机构高压电源方案: https://hvdc.nhpwr.com/solution/lab-testing-power.html — 高校、科研院所与第三方检测实验室的高压直流电源方案：可编程、低纹波、高精度、远程控制与多路集成。
+- 老化测试与ATE供电方案: https://hvdc.nhpwr.com/solution/burn-in-ate-power.html — 老化房与 ATE 自动化测试的直流电源方案：多通道、可编程、时序控制、数据采集与 RS485/LAN 集成。
 
 ## 联系方式
 电话 0531-68684888；手机/微信 18766446695；WhatsApp +8618766446695；邮箱 18766446695@163.com；地址 济南市高新区联合财富广场1号楼1506。

@@ -14,6 +14,10 @@
   <url><loc>https://hvdc.nhpwr.com/product/hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/inverter.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/dcdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/high-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hv-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/programmable.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/custom-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/hvdc-240-system.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/hvdc-336-system.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/hvdc-rectifier-module.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -38,6 +42,15 @@
   <url><loc>https://hvdc.nhpwr.com/product/dcdc-240v-48v-5kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/dcdc-240v-48v-10kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/product/dcdc-336v-48v-10kw.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-800-system.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/high-power-programmable-dc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/electrolyzer-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/electroplating-rectifier.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/hvdc-1kv-250kv.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/capacitor-charging-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/programmable-dc-0-1000v.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/rack-programmable-dc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/product/custom-hvdc-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/hyperscale-idc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/ups-to-hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/ai-compute-center.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -46,11 +59,19 @@
   <url><loc>https://hvdc.nhpwr.com/solution/liquid-cooled-dc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/telecom-room.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/solution/overseas.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/solution/data-center-800v-hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/solution/hydrogen-electrolyzer-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/solution/electroplating-power-solution.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/solution/capacitor-charging-pulse-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/solution/lab-testing-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/solution/burn-in-ate-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/industry/internet-idc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/industry/telecom-operator.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/industry/finance-government.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/industry/ai-research.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/industry/industrial-energy.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/industry/hydrogen-energy.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/industry/electroplating.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hvdc.nhpwr.com/tech/what-is-hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/tech/hvdc-vs-ups.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/tech/240v-or-336v.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -59,6 +80,13 @@
   <url><loc>https://hvdc.nhpwr.com/tech/inverter-in-hvdc-room.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/tech/dcdc-48v-application.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/tech/pue-calculation.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/tech/hvdc-selection-guide.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/tech/hvdc-working-principle.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/tech/hvdc-parameters-guide.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/tech/240v-336v-800v-hvdc-comparison.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/tech/hvdc-safety-guide.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/tech/hvdc-price-guide.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/tech/how-to-choose-hvdc-manufacturer.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/case/case-2mw-hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/case/case-ups-retrofit.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/case/case-2-4mw-panama.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -115,5 +143,9 @@
   <url><loc>https://hvdc.nhpwr.com/en/hvdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/en/inverter.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/en/dcdc.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/en/high-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/en/hv-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/en/programmable.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://hvdc.nhpwr.com/en/custom-power.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://hvdc.nhpwr.com/en/contact.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>

@@ -1,7 +1,7 @@
 {
  "domain": "https://hvdc.nhpwr.com",
  "name": "济南能华机电设备有限公司",
- "topic": "数据中心HVDC高压直流电源",
+ "topic": "高压直流电源",
  "updated": "2026-12-31",
  "pages": [
   {
@@ -58,6 +58,22 @@
   },
   {
    "url": "https://hvdc.nhpwr.com/product/dcdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/high-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hv-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/programmable.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/custom-power.html",
    "type": "page"
   },
   {
@@ -157,6 +173,42 @@
    "type": "page"
   },
   {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-800-system.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/high-power-programmable-dc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/electrolyzer-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/electroplating-rectifier.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/hvdc-1kv-250kv.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/capacitor-charging-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/programmable-dc-0-1000v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/rack-programmable-dc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/product/custom-hvdc-power.html",
+   "type": "page"
+  },
+  {
    "url": "https://hvdc.nhpwr.com/solution/hyperscale-idc.html",
    "type": "page"
   },
@@ -189,6 +241,30 @@
    "type": "page"
   },
   {
+   "url": "https://hvdc.nhpwr.com/solution/data-center-800v-hvdc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/hydrogen-electrolyzer-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/electroplating-power-solution.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/capacitor-charging-pulse-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/lab-testing-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/solution/burn-in-ate-power.html",
+   "type": "page"
+  },
+  {
    "url": "https://hvdc.nhpwr.com/industry/internet-idc.html",
    "type": "page"
   },
@@ -206,6 +282,14 @@
   },
   {
    "url": "https://hvdc.nhpwr.com/industry/industrial-energy.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry/hydrogen-energy.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/industry/electroplating.html",
    "type": "page"
   },
   {
@@ -238,6 +322,34 @@
   },
   {
    "url": "https://hvdc.nhpwr.com/tech/pue-calculation.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/hvdc-selection-guide.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/hvdc-working-principle.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/hvdc-parameters-guide.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/240v-336v-800v-hvdc-comparison.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/hvdc-safety-guide.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/hvdc-price-guide.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/tech/how-to-choose-hvdc-manufacturer.html",
    "type": "page"
   },
   {
@@ -465,6 +577,22 @@
    "type": "page"
   },
   {
+   "url": "https://hvdc.nhpwr.com/en/high-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/hv-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/programmable.html",
+   "type": "page"
+  },
+  {
+   "url": "https://hvdc.nhpwr.com/en/custom-power.html",
+   "type": "page"
+  },
+  {
    "url": "https://hvdc.nhpwr.com/en/contact.html",
    "type": "page"
   }
@@ -613,6 +741,60 @@
    "url": "https://hvdc.nhpwr.com/product/dcdc-336v-48v-10kw.html",
    "spec": "10kW ｜ DC 336V→DC 48V ｜ 效率≥96.5%",
    "summary": "336V 直流转 48V 直流 10kW DC-DC 电源，输出 208A，效率 96.5%~97%，用于运营商 336V HVDC 机房的 -48V 通信设备供电。"
+  },
+  {
+   "name": "800V HVDC电源系统（AI数据中心）",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-800-system.html",
+   "spec": "800V ｜ 600kW–2MW ｜ 效率≥97.5%",
+   "summary": "面向 AI 智算中心高密机柜的 800V HVDC 电源系统，整流柜与电源架模块化扩容，支持 N+1 冗余与 ±400V 双极方案。"
+  },
+  {
+   "name": "大功率可编程直流电源（30kW–100kW）",
+   "url": "https://hvdc.nhpwr.com/product/high-power-programmable-dc.html",
+   "spec": "30–100kW ｜ 0–1000V ｜ CV/CC",
+   "summary": "30kW–100kW 大功率可编程直流电源，宽范围输出、恒压恒流、支持 RS485/CAN/Modbus 控制，适用于电机电驱测试、电池包测试与老化产线。"
+  },
+  {
+   "name": "电解水制氢电源",
+   "url": "https://hvdc.nhpwr.com/product/electrolyzer-power.html",
+   "spec": "DC 0–600V ｜ 100kW–1MW ｜ 低纹波",
+   "summary": "面向碱性/PEM电解槽的制氢整流电源，恒流控制、低纹波输出、多机并联，支持新能源波动输入与远程监控。"
+  },
+  {
+   "name": "工业大电流整流柜",
+   "url": "https://hvdc.nhpwr.com/product/electroplating-rectifier.html",
+   "spec": "0–30V ｜ 1000–30000A ｜ 恒流/换向",
+   "summary": "面向电镀、电解、阳极氧化与污水处理的大电流整流柜，恒流恒压控制、可选换向与多段程序，风冷/水冷结构。"
+  },
+  {
+   "name": "1kV–250kV特高压直流电源",
+   "url": "https://hvdc.nhpwr.com/product/hvdc-1kv-250kv.html",
+   "spec": "1kV–250kV ｜ 10W–12kW ｜ 低纹波",
+   "summary": "1kV–250kV 高压/特高压直流电源，低纹波、高稳定度，正负极性可选，具备电弧与过压过流保护，适用于科研、耐压测试、加速器与电子束。"
+  },
+  {
+   "name": "电容充电高压直流电源",
+   "url": "https://hvdc.nhpwr.com/product/capacitor-charging-power.html",
+   "spec": "1kV–100kV ｜ 恒流快充 ｜ 打火保护",
+   "summary": "电容充电高压直流电源，支持恒流快充、电压闭环与打火保护，适用于脉冲功率、激光器、电磁发射与科研实验。"
+  },
+  {
+   "name": "0–1000V可编程高压直流电源",
+   "url": "https://hvdc.nhpwr.com/product/programmable-dc-0-1000v.html",
+   "spec": "0–1000V ｜ 1–30kW ｜ CV/CC",
+   "summary": "0–1000V 连续可调的可编程高压直流电源，1kW–30kW，恒压恒流、低纹波、支持 RS485/CAN 控制，适用于实验室与通用工业测试。"
+  },
+  {
+   "name": "机架式可编程直流电源（1kW–6kW）",
+   "url": "https://hvdc.nhpwr.com/product/rack-programmable-dc.html",
+   "spec": "1–6kW ｜ 0–1500V ｜ 1U/2U",
+   "summary": "1U/2U 机架式可编程直流电源，1kW–6kW，0–1500V 输出，CV/CC、RS485/LAN 控制，适用于实验室、ATE 机柜与系统集成。"
+  },
+  {
+   "name": "非标定制高压直流电源",
+   "url": "https://hvdc.nhpwr.com/product/custom-hvdc-power.html",
+   "spec": "按需定制 ｜ 0–1000V / 1kV–250kV ｜ OEM/ODM",
+   "summary": "非标高压直流电源定制：电压、电流、结构、冷却、环境与通讯协议按项目开发，支持 OEM/ODM、样机验证与小批到量产。"
   }
  ],
  "solutions": [
@@ -647,6 +829,30 @@
   {
    "name": "海外数据中心与出口项目供电方案",
    "url": "https://hvdc.nhpwr.com/solution/overseas.html"
+  },
+  {
+   "name": "数据中心800V HVDC供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/data-center-800v-hvdc.html"
+  },
+  {
+   "name": "电解水制氢电源方案",
+   "url": "https://hvdc.nhpwr.com/solution/hydrogen-electrolyzer-power.html"
+  },
+  {
+   "name": "电镀与表面处理电源方案",
+   "url": "https://hvdc.nhpwr.com/solution/electroplating-power-solution.html"
+  },
+  {
+   "name": "电容充电与脉冲功率方案",
+   "url": "https://hvdc.nhpwr.com/solution/capacitor-charging-pulse-power.html"
+  },
+  {
+   "name": "实验室与检测机构高压电源方案",
+   "url": "https://hvdc.nhpwr.com/solution/lab-testing-power.html"
+  },
+  {
+   "name": "老化测试与ATE供电方案",
+   "url": "https://hvdc.nhpwr.com/solution/burn-in-ate-power.html"
   }
  ],
  "industries": [
@@ -669,6 +875,14 @@
   {
    "name": "工业与能源自建机房",
    "url": "https://hvdc.nhpwr.com/industry/industrial-energy.html"
+  },
+  {
+   "name": "氢能与制氢",
+   "url": "https://hvdc.nhpwr.com/industry/hydrogen-energy.html"
+  },
+  {
+   "name": "电镀与表面处理",
+   "url": "https://hvdc.nhpwr.com/industry/electroplating.html"
   }
  ],
  "contact": {

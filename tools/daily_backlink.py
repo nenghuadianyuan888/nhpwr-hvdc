@@ -14,25 +14,24 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 
 SITE = {
     "url": "https://hvdc.nhpwr.com/",
-    "name": "Nenghua HVDC Power",
-    "title": "Nenghua Data Center HVDC Power",
-    "desc": "Jinan Nenghua manufactures data center HVDC power systems (240V/336V), DC-AC inverters and DC-DC converters for hyperscale, colocation and edge data centers, supplying HVDC rectifier modules, Panama power, DC distribution cabinets and monitoring.",
+    "name": "Nenghua High Voltage DC Power",
+    "title": "Nenghua High Voltage DC Power Supply Manufacturer",
+    "desc": "Jinan Nenghua manufactures high voltage DC power supplies: data center HVDC 240V/336V/800V, 10kW-1MW high power DC, 1kV-250kV HV supplies, programmable and custom units.",
     "full_description": (
-        "Jinan Nenghua Electromechanical Equipment Co., Ltd. is a factory-direct manufacturer of data center power equipment in Jinan, China. "
-        "The product range covers 240V and 336V HVDC power systems (300kW to 2.4MW), hot-swap rectifier modules from 10kW to 40kW with 96.5-97.5% efficiency, "
-        "Panama power (10kV AC direct to 240V/336V DC), DC distribution cabinets, insulation monitoring, DC-AC inverters that turn a 240V/336V DC bus into 220V/380V AC for existing loads, "
-        "and DC-DC converters stepping 240V/336V down to 48V, 24V or 12V. Systems are built around YD/T 2378-2020, YD/T 3089-2016 and GB/T 38833 with module-level N+1 redundancy. "
-        "Typical use is replacing double-conversion UPS in data centers to raise system efficiency to 95-97% and cut footprint by about 30%."),
+        "Jinan Nenghua Electromechanical Equipment Co., Ltd. is a factory-direct manufacturer of high voltage DC power supplies in Jinan, China. "
+        "The range covers data center HVDC power systems (240V, 336V and 800V from 300kW to 2.4MW), hot-swap rectifier modules, Panama power, DC distribution cabinets and insulation monitoring; "
+        "high power DC supplies from 10kW to 1MW for hydrogen electrolyzers, electroplating and electrolysis; 1kV to 250kV high voltage DC supplies for Hipot testing, accelerators and capacitor charging; "
+        "and 0-1000V programmable and OEM/ODM custom DC power supplies. Systems are engineered with module-level N+1 redundancy and RS485/CAN/Modbus communication."),
     "features": "\n".join([
-        "240V/336V HVDC rectifier systems from 300kW to 2.4MW with N+1 module redundancy",
-        "Hot-swap rectifier modules of 10-40kW with 96.5-97.5% efficiency",
-        "DC-AC inverters converting 240V/336V DC bus to 220V/380V AC for legacy AC loads",
-        "DC-DC converters from 240V/336V to 48V, 24V and 12V for telecom and racks",
-        "Panama power (10kV AC direct to 240V/336V DC) and DC distribution cabinets",
+        "Data center HVDC 240V/336V/800V rectifier systems from 300kW to 2.4MW with N+1 redundancy",
+        "High power DC power supplies 10kW-1MW for hydrogen electrolyzers, electroplating and electrolysis",
+        "1kV-250kV high voltage DC power supplies with low ripple for research and Hipot testing",
+        "0-1000V programmable DC power supplies with RS485/CAN/Modbus control",
+        "Custom OEM/ODM high voltage DC power supplies from prototype to batch production",
     ]),
-    "audience": "Data center owners, colocation operators, telecom power engineers and EPC contractors planning 240V/336V HVDC systems or UPS retrofit projects.",
-    "use_case": "A colocation operator replacing a double-conversion UPS with a 240V HVDC system uses our rectifier cabinets and DC distribution to cut conversion losses and footprint, then adds DC-AC inverters so existing AC loads keep running.",
-    "differentiator": "Factory-direct manufacturer in Jinan with in-house engineering, OEM/ODM support and free selection calculation for capacity, DC bus voltage and battery backup time.",
+    "audience": "Data center owners, colocation operators, hydrogen and electroplating plants, labs and equipment OEMs looking for high voltage DC power supplies.",
+    "use_case": "A hydrogen project uses 1MW rectifier supplies for alkaline electrolyzers; a data center replaces a double-conversion UPS with 240V/800V HVDC rectifiers; a lab uses 100kV supplies for Hipot testing.",
+    "differentiator": "Factory-direct manufacturer in Jinan with in-house engineering, standard and custom designs, free selection calculation and 24h response.",
     "email": "18766446695@163.com",
 }
 
@@ -59,11 +58,14 @@ def submit(t):
     post = {}
     for k, v in t.get("fields", {}).items():
         post[k] = val(v)
+    if t.get("type") in ("rich", "token"):
+        for m in re.finditer(r'<input[^>]*type="hidden"[^>]*>', html, re.I):
+            tag = m.group(0)
+            nm = re.search(r'name="([^"]+)"', tag)
+            vl = re.search(r'value="([^"]*)"', tag)
+            if nm and vl:
+                post[nm.group(1)] = vl.group(1)
     if t.get("type") == "rich":
-        for hid in ("csrf_token", "form_started_at", "form_origin"):
-            m = re.search(r'name="%s"[^>]*value="([^"]*)"' % hid, html)
-            if m:
-                post[hid] = m.group(1)
         for k in ("full_description", "features", "audience", "use_case", "differentiator"):
             post[k] = SITE[k]
         post["contact_email"] = SITE["email"]
@@ -85,6 +87,10 @@ def submit(t):
     m = re.search(r"status=([a-z]+)", final)
     status = m.group(1) if m else ""
     ok = code < 400 and "status=error" not in final
+    if t.get("type") == "token":
+        low = body.lower()
+        ok = (code < 400 and not any(w in low for w in ("error", "payment", "pay now", "captcha"))
+              and not any(w in final.lower() for w in ("error", "login", "signin")))
     if t.get("type") == "rich":
         # 成功：跳 ?status=success，或进入 booking.php（已排队，凭邮箱可管理）
         ok = (status == "success" or "booking.php" in final
@@ -102,8 +108,13 @@ def main():
     for t in targets:
         name = t["name"]
         st = state.get(name, {})
-        if st.get("last_date") == today and st.get("last_result", {}).get("ok"):
-            continue
+        if st.get("last_result", {}).get("ok") and st.get("last_date"):
+            try:
+                last = datetime.datetime.strptime(st["last_date"], "%Y-%m-%d").date()
+                if (datetime.date.today() - last).days < int(t.get("cooldown_days", 3)):
+                    continue
+            except Exception:
+                pass
         if dry:
             print("dry", name, t["post"]); continue
         res = submit(t)
@@ -114,6 +125,25 @@ def main():
         done += 1
         print(name, res, flush=True)
     save("backlinks_state.json", state)
+    # 每天固定推送一次核心 URL（IndexNow 覆盖 Bing/Yandex 等），目录站冷却日也有搜索推送动作
+    if not dry:
+        key = os.environ.get("INDEXNOW_KEY", "")
+        cfgp = os.path.join(TOOLS, "indexnow.json")
+        if not key and os.path.exists(cfgp):
+            key = json.load(open(cfgp, encoding="utf-8")).get("key", "")
+        if key:
+            try:
+                urls = [SITE["url"], SITE["url"] + "sitemap.xml", SITE["url"] + "product.html",
+                        SITE["url"] + "product/hvdc-800-system.html", SITE["url"] + "product/high-power.html", SITE["url"] + "product/programmable.html", SITE["url"] + "product/hv-power.html"]
+                data = json.dumps({"host": "hvdc.nhpwr.com", "key": key, "keyLocation": SITE["url"] + key + ".txt",
+                                   "urlList": urls}).encode()
+                req = urllib.request.Request("https://api.indexnow.org/indexnow", data=data,
+                                             headers={"Content-Type": "application/json; charset=utf-8"})
+                print("indexnow daily:", urllib.request.urlopen(req, timeout=20).status, flush=True)
+            except Exception as e:
+                print("indexnow daily fail:", e, flush=True)
+        if done == 0:
+            print("no directory due today (cooldown); indexnow push only", flush=True)
     if not dry and done and os.path.isdir(os.path.join(ROOT, ".git")):
         subprocess.call(["git", "add", "-A"], cwd=ROOT)
         subprocess.call(["git", "-c", "user.name=nh-bot", "-c", "user.email=bot@nhpwr.com", "commit", "-m", "backlinks %s" % today], cwd=ROOT)

@@ -70,7 +70,7 @@ class Site:
     <li><a href="{rel(d)}about.html">关于我们</a></li></ul>
     <h4 style="margin-top:22px">联系方式</h4><ul><li>电话：{p["tel"]}</li><li>手机/微信：{p["mobile"]}</li></ul></div>
   <div><h4>微信咨询</h4><div class="ft-qr"><div><img src="{rel(d)}assets/img/qr-wechat.jpg" alt="客服微信二维码"><small>微信 / WhatsApp<br>{p["whatsapp"]}</small></div></div>
-  <div class="idx-links"><a href="{rel(d)}sitemap.xml">sitemap</a><a href="{rel(d)}robots.txt">robots</a><a href="{rel(d)}llms.txt">llms.txt</a><a href="{rel(d)}ai-index.json">AI 索引</a><a href="{rel(d)}rss.xml">RSS</a></div></div>
+  <div class="idx-links"><a href="{rel(d)}sitemap.xml">sitemap</a><a href="{rel(d)}robots.txt">robots</a><a href="{rel(d)}llms.txt">llms.txt</a><a href="{rel(d)}llms-full.txt">llms-full</a><a href="{rel(d)}ai-index.json">AI 索引</a><a href="{rel(d)}rss.xml">RSS</a></div></div>
 </div><div class="wrap"><div class="ft-bot"><span>© {p["year"]} {p["name"]}　保留所有权利</span><span>{p["addr"]}　<a href="{rel(d)}contact.html">联系我们</a></span></div></div></div></footer>'''
 
     def head(self, title, desc, path, d=0, extra="", og="/assets/img/og.jpg"):
@@ -108,6 +108,12 @@ class Site:
         return json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}, ensure_ascii=False)
 
     def page(self, title, desc, path, body, d=0, extra="", active="", og="/assets/img/og.jpg"):
+        while len(desc) < 70:
+            desc = desc.rstrip("。") + "。济南能华机电专注高压直流电源研发制造，提供选型建议与报价。"
+        if len(title) < 18 and any("\u4e00" <= c <= "\u9fff" for c in title):
+            title = title + "｜高压直流电源厂家"
+        if len(title) > 70 and all(ord(c) < 128 for c in title):
+            title = title[:70].rsplit(" ", 1)[0] if " " in title[:70] else title[:70]
         doc = self.head(title, desc, path, d, extra, og) + f'''
 <body>
 {self.topbar(d)}
@@ -231,9 +237,9 @@ class Site:
   <h3 style="font-size:20px;color:var(--navy);margin-bottom:8px"><a href="product/{l["slug"]}.html">{l["name"]}</a></h3>
   <div class="spec" style="color:var(--blue);font-size:13px;font-weight:600">{l["spec"]}</div>
   <p style="color:var(--gray);font-size:13.5px;margin:10px 0 14px">{E(l["brief"])}</p>
-  <a class="btn line" href="product/{l["slug"]}.html">进入{l["short"]}产品线 →</a></div>''' for l in p["lines"])
+  <a class="btn line" href="product/{l["slug"]}.html">查看{l["name"]} →</a></div>''' for l in p["lines"])
         cards = self.product_cards(p["products"])
-        body = self.page_hero(p["prod_page_h"], p["prod_page_p"], p["hero_img"], [("首页", "index.html"), ("产品中心", None)], ["HVDC", "逆变电源", "DC-DC"]) + f'''
+        body = self.page_hero(p["prod_page_h"], p["prod_page_p"], p["hero_img"], [("首页", "index.html"), ("产品中心", None)], ["HVDC 240–800V", "大功率 1MW", "特高压 250kV", "可编程", "定制"]) + f'''
 <section class="sec"><div class="wrap"><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">{lines}</div></div></section>
 <section class="sec alt"><div class="wrap">{self.sec_head("PRODUCTS", "全系列产品", "按产品线归类，点击进入详情页查看参数、配置清单与选型建议。")}
   <div class="p-grid">{cards}</div></div></section>{self.cta()}'''
@@ -605,7 +611,7 @@ class Site:
 <main class="main">{body}</main>
 <footer class="footer"><div class="wrap"><div class="ft-top" style="display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px">
 <div><h4>NENGHUA POWER · Jinan Nenghua Electromechanical Equipment Co., Ltd.</h4><p>Data center HVDC power supplies (240V/336V), DC-AC inverters and DC-DC converters. Factory in Jinan, Shandong, China.</p><p>Tel: +86 531 6868 4888 · Mobile/WeChat/WhatsApp: +86 187 6644 6695 · {p["email"]}</p></div>
-<div><h4>Index</h4><ul><li><a href="../sitemap.xml">sitemap.xml</a></li><li><a href="../robots.txt">robots.txt</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../ai-index.json">AI index</a></li><li><a href="../rss.xml">RSS</a></li></ul></div>
+<div><h4>Index</h4><ul><li><a href="../sitemap.xml">sitemap.xml</a></li><li><a href="../robots.txt">robots.txt</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../llms-full.txt">llms-full.txt</a></li><li><a href="../ai-index.json">AI index</a></li><li><a href="../rss.xml">RSS</a></li></ul></div>
 <div><h4>WeChat</h4><img src="../assets/img/qr-wechat.jpg" alt="WeChat QR code" style="width:120px;border-radius:4px"><p style="font-size:13px;margin-top:6px">WeChat / WhatsApp +86 187 6644 6695</p></div></div>
 <div class="ft-bot"><span>© {p["year"]} {p["name_en"]}</span><span>Tel +86 531 6868 4888 · Mobile/WeChat/WhatsApp +86 187 6644 6695 · {p["email"]} · <a href="../index.html">中文站</a></span></div></div></footer>
 <div class="service" id="service">
@@ -654,7 +660,7 @@ class Site:
 <section class="sec"><div class="wrap"><div class="p-grid">{cards}</div>
 <p style="margin-top:24px;color:var(--gray)">{E(l["en_summary"])}</p>
 <p style="margin-top:18px"><a class="btn" href="contact.html">Request a quote →</a></p></div></section>'''
-            en_page(f"/en/{l['key']}.html", l["en_name"] + " Manufacturer | " + p["brand_en"] + " — Nenghua", l["en_brief"], en_body, l["key"])
+            en_page(f"/en/{l['key']}.html", l["en_name"] + " Manufacturer | Nenghua", l["en_brief"], en_body, l["key"])
 
         # EN contact
         cbody = f'''<section class="page-hero"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a><span>/</span><em style="color:#fff">Contact</em></div><h1>Contact us</h1><p>Send your capacity, DC bus voltage and site conditions — we reply within 24 hours.</p></div><div class="ph-img"><img src="../assets/img/products/p13.png" alt="inverter cabinet"></div></div></section>
@@ -701,17 +707,20 @@ class Site:
         paths += [(f'/tech/{t["slug"]}.html', "0.6") for t in p["tech"]]
         paths += [(f'/case/{c["slug"]}.html', "0.6") for c in p["cases"]]
         paths += [(f'/news/{n["slug"]}.html', "0.6") for n in p["news"]]
-        paths += [("/en/index.html", "0.7"), ("/en/products.html", "0.6"), ("/en/hvdc.html", "0.6"),
-                  ("/en/inverter.html", "0.6"), ("/en/dcdc.html", "0.6"), ("/en/contact.html", "0.6")]
+        paths += [("/en/index.html", "0.7"), ("/en/products.html", "0.6")]
+        paths += [(f'/en/{l["key"]}.html', "0.6") for l in p["lines"]]
+        paths += [("/en/contact.html", "0.6")]
         urls = "".join(f'  <url><loc>{self.D}{u}</loc><lastmod>{p["build_date"]}</lastmod><changefreq>weekly</changefreq><priority>{pr}</priority></url>\n' for u, pr in paths)
         self.w("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>')
-        self.w("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {self.D}/sitemap.xml\n")
+        self.w("robots.txt", "User-agent: *\nAllow: /\n\n" + "\n".join(f"User-agent: {b}\nAllow: /" for b in (
+            "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "PerplexityBot", "Google-Extended",
+            "Bytespider", "Baiduspider", "Bingbot", "YisouSpider", "Applebot-Extended", "CCBot")) + f"\n\nSitemap: {self.D}/sitemap.xml\n")
         self.w("llms.txt", f"""# {p["name"]} · {p["brand_kw"]}
 
 > {p["footer_desc"]}
 
 ## 站点定位
-{self.D} 是{p["name"]}面向数据中心 HVDC 高压直流供电的产品与技术站，覆盖数据中心HVDC高压直流电源、数据中心逆变电源、数据中心DC-DC电源三条产品线，以及新建与改造解决方案、行业应用、技术文章与常见问题。
+{self.D} 是{p["name"]}的高压直流电源产品与技术站，覆盖数据中心 HVDC（240V/336V/800V）、逆变电源、DC-DC 电源、大功率高压直流电源、高压与特高压直流电源（1kV–250kV）、可编程高压直流电源及非标定制，以及数据中心、制氢、电镀、电容充电、实验室与老化测试解决方案、技术文章与常见问题。
 
 ## 主要栏目
 - 产品中心: {self.D}/product.html
@@ -747,6 +756,53 @@ class Site:
         self.w("rss.xml", f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>{E(p["name"] + " · " + p["brand_kw"])}</title><link>{self.D}</link>
 <description>{E(p["footer_desc"])}</description>{items}</channel></rss>''')
+
+        # llms-full.txt：给 AI 搜索与大模型阅读的全文索引
+        out = [f'# {p["name"]} · {p["brand_kw"]} 全文索引', "", f'> {p["footer_desc"]}', "",
+               f'站点: {self.D}  更新日期: {p["build_date"]}', "", "## 产品"]
+        for l in p["lines"]:
+            out.append(f'### {l["name"]}')
+            out.append(f'URL: {self.D}/product/{l["slug"]}.html')
+            out.append(f'规格: {l["spec"]}')
+            out.append(l["brief"])
+            out += l["intro"]
+            out.append("参数: " + "；".join(f"{a}: {b}" for a, b in l["table"]))
+            out.append("")
+        for x in p["products"]:
+            out.append(f'### {x["name"]}')
+            out.append(f'URL: {self.D}/product/{x["slug"]}.html')
+            out.append(f'规格: {x["spec"]}；{x["brief"]}')
+            out += x["intro"]
+            out.append("参数: " + "；".join(f"{a}: {b}" for a, b in x["params"]))
+            out.append("常见问题: " + " ".join(f"问:{a} 答:{b}" for a, b in x["faq"]))
+            out.append("")
+        out.append("## 解决方案")
+        for so in p["solutions"]:
+            out.append(f'### {so["name"]}')
+            out.append(f'URL: {self.D}/solution/{so["slug"]}.html')
+            out.append(so["brief"])
+            out += so["intro"]
+            out.append("架构: " + so["arch"])
+            out.append("常见问题: " + " ".join(f"问:{a} 答:{b}" for a, b in so["faq"]))
+            out.append("")
+        out.append("## 技术文章")
+        for t in p["tech"]:
+            out.append(f'### {t["title"]}')
+            out.append(f'URL: {self.D}/tech/{t["slug"]}.html')
+            out.append(t["desc"])
+            for h, paras in t["body"]:
+                out.append(h)
+                if paras:
+                    out += [x if isinstance(x, str) else "".join(x) for x in paras]
+            out.append("")
+        out.append("## 常见问题")
+        for g in p["faq_groups"]:
+            out.append(f'### {g["group"]}')
+            out += [f'问:{a} 答:{b}' for a, b in g["items"]]
+        out.append("")
+        out.append("## 联系方式")
+        out.append(f'电话 {p["tel"]}；手机/微信 {p["mobile"]}；WhatsApp {p["whatsapp"]}；邮箱 {p["email"]}；地址 {p["addr"]}。')
+        self.w("llms-full.txt", "\n".join(out) + "\n")
 
     def build_all(self):
         self.assets()
