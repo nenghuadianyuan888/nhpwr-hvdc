@@ -1,5 +1,35 @@
 {
  "published": [
+  "auto-2ad2c05592",
+  "auto-2d2f69277c",
+  "auto-3c183f9e5b",
+  "auto-7eaa84666d",
+  "auto-83192c8ccd",
+  "auto-95fdba7ee8",
+  "auto-9a1ba21086",
+  "auto-9fc832e320",
+  "auto-a2bafadf21",
+  "auto-e0d9e4eeff",
+  "kw-dc-breaker-fuse",
+  "kw-dc-cabinet-400-630",
+  "kw-dcdc-10kw-parallel",
+  "kw-dcdc-12-24-monitor",
+  "kw-edge-300kw-config",
+  "kw-hvdc-240-price-600kw",
+  "kw-hvdc-336-vendor",
+  "kw-hvdc-battery-calc",
+  "kw-hvdc-commissioning-checklist",
+  "kw-hvdc-current-sharing",
+  "kw-hvdc-efficiency-curve",
+  "kw-hvdc-insulation-monitor-select",
+  "kw-hvdc-monitoring-data",
+  "kw-hvdc-vs-ups-tco",
+  "kw-inverter-336-60kva-ac",
+  "kw-inverter-5kva-load",
+  "kw-liquid-cooling-hvdc",
+  "kw-module-hotswap-steps",
+  "kw-rack-dcdc-share",
+  "kw-rectifier-20-or-40kw",
   "q-336v-telecom-upgrade",
   "q-ai-rack-100kw",
   "q-dcdc-48v-100kw",
@@ -17,6 +47,10 @@
   {
    "date": "2026-12-31",
    "count": 2
+  },
+  {
+   "date": "2026-12-31",
+   "count": 10
   },
   {
    "date": "2026-12-31",
