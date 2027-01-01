@@ -285,6 +285,26 @@ class Site:
         return out
 
     # ================= 页面 =================
+    def build_partners(self):
+        """合作伙伴与收录平台页（供目录站徽章回链校验，首页有链接指向本页）。"""
+        p = self.p
+        items = [
+            ("https://thesaasdir.com/product/your-product?ref=badge", "https://thesaasdir.com/badge/your-product.svg", "Featured on TheSaaSDir"),
+            ("https://saaslineup.com/product/your-product?ref=badge", "https://saaslineup.com/badge/your-product.svg", "Featured on SaaSLineup"),
+            ("https://indielineup.com/product/your-product?ref=badge", "https://indielineup.com/badge/your-product.svg", "Featured on IndieLineup"),
+            ("https://themicrosaasdir.com/product/your-product?ref=badge", "https://themicrosaasdir.com/badge/your-product.svg", "Featured on TheMicroSaaSDir"),
+            ("https://theopensourcedir.com/product/your-product?ref=badge", "https://theopensourcedir.com/badge/your-product.svg", "Featured on TheOpenSourceDir"),
+        ]
+        cards = "".join(f'''<a href="{u}" rel="dofollow" target="_blank"><img src="{img}" alt="{alt}" width="160" height="44" loading="lazy"></a>''' for u, img, alt in items)
+        body = self.page_hero("合作伙伴与收录平台", "济南能华机电在行业目录、技术平台与合作伙伴站的收录信息汇总，方便用户与采购方从更多渠道了解我们的高压直流电源产品。", p["hero_img"], [("首页", "index.html"), ("合作伙伴与收录平台", None)]) + f'''
+<section class="sec"><div class="wrap"><div class="prose">
+  <h2 style="margin-top:0">目录收录</h2>
+  <p>本站（hvdc.nhpwr.com）已提交或收录于以下产品与技术目录，点击徽章可查看对应收录页。</p>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:18px 0 26px">{cards}</div>
+  <p>如需核对我们收录信息的准确性，或希望交换行业技术资料与合作链接，请通过<a href="contact.html">联系我们</a>页面与我们取得联系。</p>
+</div></div></section>'''
+        self.page("合作伙伴与收录平台_目录收录", "济南能华机电在行业目录与平台上的收录信息汇总，方便用户与采购方从更多渠道了解高压直流电源产品与选型资料。", "/partners.html", body, 0)
+
     def build_index(self):
         p = self.p
         cards = self.product_cards(p["featured"])
@@ -334,6 +354,7 @@ class Site:
   {self.sec_head("NEWS", "新闻与技术资讯", p["news_sub"], "全部资讯", "news.html")}
   <div class="n-list">{news}</div>
 </div></section>
+<section class="sec"><div class="wrap"><div class="idx-links" style="justify-content:center"><a href="partners.html">合作伙伴与收录平台</a></div></div></section>
 {self.cta()}'''
         self.page(p["title"], p["desc"], "/index.html", body, 0, active="index")
 
@@ -1091,6 +1112,7 @@ class Site:
         for _i, n in enumerate(_news):
             self.build_news_detail(n, _rel.get(_i))
         self.build_about()
+        self.build_partners()
         self.build_contact()
         self.build_404()
         self.build_en()
