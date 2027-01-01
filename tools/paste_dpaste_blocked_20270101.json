@@ -1,0 +1,7 @@
+{
+ "date": "2027-01-01",
+ "platform": "dpaste.com",
+ "api": "POST https://dpaste.com/api/v2/ (content/expiry_days=365/syntax=text)",
+ "result": "published 10013 pastes via concurrent worker (~4-5 req/s); all initially HTTP 200 with backlink; at 12:03 CST dpaste blocked VM IP 39.97.245.230 ('violating Terms of Service, unblocked after 30 days') and all pastes became 410 Gone (verified from both VM and local Windows IP). No links counted.",
+ "conclusion": "dpaste.com cannot be used at 10k scale; bulk publishing triggers ToS ban & purge. Excluded from tools/backlinks_extra.json."
+}
