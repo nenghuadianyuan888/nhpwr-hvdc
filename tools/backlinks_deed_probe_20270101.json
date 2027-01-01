@@ -1,0 +1,105 @@
+{
+ "date": "2027-01-01",
+ "platform": "deed.page",
+ "endpoint": "PUT https://deed.page/v1/sites?slug=<slug>&ref=blog",
+ "content_type": "text/html",
+ "limits": {
+  "sites_free": 25,
+  "new_sites_per_hour_per_ip": 10,
+  "body_max": "4MB"
+ },
+ "index": "robots.txt Allow all + sitemap, no meta robots, no x-robots-tag",
+ "links": "own anchors dofollow; platform badge/report links rel=noopener nofollow",
+ "records": [
+  {
+   "plat": "deed.page",
+   "title": "舰载甲板28.5V/600A航空直流地面电源维护：日常点检与处理要点",
+   "url": "https://nhpwr-gpu-maint-78d354d0c1-1.deed.page/",
+   "slug": "nhpwr-gpu-maint-78d354d0c1-1",
+   "src": "https://gpu.nhpwr.com/news/gpu-maint-78d354d0c1.html",
+   "verified": true,
+   "ts": "2027-01-01 11:07:52"
+  },
+  {
+   "plat": "deed.page",
+   "title": "航空院校270V航空高压直流电源来图定制：采购前要确认的事项",
+   "url": "https://nhpwr-gpu-buy-c01e302a17-2.deed.page/",
+   "slug": "nhpwr-gpu-buy-c01e302a17-2",
+   "src": "https://gpu.nhpwr.com/news/gpu-buy-c01e302a17.html",
+   "verified": true,
+   "ts": "2027-01-01 11:07:57"
+  },
+  {
+   "plat": "deed.page",
+   "title": "野战机场航空蓄电池充电机选型参数：怎么选：三个参数定档",
+   "url": "https://nhpwr-gpu-select-f3bb971348-3.deed.page/",
+   "slug": "nhpwr-gpu-select-f3bb971348-3",
+   "src": "https://gpu.nhpwr.com/news/gpu-select-f3bb971348.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:02"
+  },
+  {
+   "plat": "deed.page",
+   "title": "航空会展28V航空直流电源控制方式：参数口径与计算过程",
+   "url": "https://nhpwr-gpu-tech-a4e42e5262-4.deed.page/",
+   "slug": "nhpwr-gpu-tech-a4e42e5262-4",
+   "src": "https://gpu.nhpwr.com/news/gpu-tech-a4e42e5262.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:06"
+  },
+  {
+   "plat": "deed.page",
+   "title": "航空院校115V400Hz转270V整流电源保护功能：关键参数与常见误区",
+   "url": "https://nhpwr-freq-tech-ba334fa6da-5.deed.page/",
+   "slug": "nhpwr-freq-tech-ba334fa6da-5",
+   "src": "https://400hz.nhpwr.com/news/freq-tech-ba334fa6da.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:11"
+  },
+  {
+   "plat": "deed.page",
+   "title": "维修机库400Hz旋转变频机组过温：日常点检与处理要点",
+   "url": "https://nhpwr-freq-maint-933909ea4a-6.deed.page/",
+   "slug": "nhpwr-freq-maint-933909ea4a-6",
+   "src": "https://400hz.nhpwr.com/news/freq-maint-933909ea4a.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:15"
+  },
+  {
+   "plat": "deed.page",
+   "title": "喷漆机库400Hz旋转变频机组输出电压不稳：现场处理与预防措施",
+   "url": "https://nhpwr-freq-maint-7ade02d6ec-7.deed.page/",
+   "slug": "nhpwr-freq-maint-7ade02d6ec-7",
+   "src": "https://400hz.nhpwr.com/news/freq-maint-7ade02d6ec.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:19"
+  },
+  {
+   "plat": "deed.page",
+   "title": "机场货运区航空变流器多少钱：配置清单与交期说明",
+   "url": "https://nhpwr-freq-buy-0e236b4cd4-8.deed.page/",
+   "slug": "nhpwr-freq-buy-0e236b4cd4-8",
+   "src": "https://400hz.nhpwr.com/news/freq-buy-0e236b4cd4.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:23"
+  },
+  {
+   "plat": "deed.page",
+   "title": "近机位装甲车启动电源使用说明：现场处理与预防措施",
+   "url": "https://nhpwr-mil-maint-e671c14097-9.deed.page/",
+   "slug": "nhpwr-mil-maint-e671c14097-9",
+   "src": "https://junyong.nhpwr.com/news/mil-maint-e671c14097.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:28"
+  },
+  {
+   "plat": "deed.page",
+   "title": "MRO维修厂军用270V高压直流电源选型表：按负载核算功率与压降",
+   "url": "https://nhpwr-mil-select-9b437e5d2c-10.deed.page/",
+   "slug": "nhpwr-mil-select-9b437e5d2c-10",
+   "src": "https://junyong.nhpwr.com/news/mil-select-9b437e5d2c.html",
+   "verified": true,
+   "ts": "2027-01-01 11:08:31"
+  }
+ ]
+}

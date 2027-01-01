@@ -72840,5 +72840,75 @@
   "url": "https://graph.org/8kV-300W直流高压电源保养手册清灰紧固与易损件-01-01-2",
   "status": "live",
   "note": "2027-01-01 API 批量发布 wave3（Graph.org createPage API 分片并行，账号轮换），正文含原文与官网回链（已验证）"
+ },
+ {
+  "name": "Deed.page: 舰载甲板28.5V/600A航空直流地面电源维护：日常点检与处理要点",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-gpu-maint-78d354d0c1-1.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 航空院校270V航空高压直流电源来图定制：采购前要确认的事项",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-gpu-buy-c01e302a17-2.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 野战机场航空蓄电池充电机选型参数：怎么选：三个参数定档",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-gpu-select-f3bb971348-3.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 航空会展28V航空直流电源控制方式：参数口径与计算过程",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-gpu-tech-a4e42e5262-4.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 航空院校115V400Hz转270V整流电源保护功能：关键参数与常见误区",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-freq-tech-ba334fa6da-5.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 维修机库400Hz旋转变频机组过温：日常点检与处理要点",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-freq-maint-933909ea4a-6.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 喷漆机库400Hz旋转变频机组输出电压不稳：现场处理与预防措施",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-freq-maint-7ade02d6ec-7.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 机场货运区航空变流器多少钱：配置清单与交期说明",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-freq-buy-0e236b4cd4-8.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: 近机位装甲车启动电源使用说明：现场处理与预防措施",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-mil-maint-e671c14097-9.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
+ },
+ {
+  "name": "Deed.page: MRO维修厂军用270V高压直流电源选型表：按负载核算功率与压降",
+  "date": "2027-01-01",
+  "url": "https://nhpwr-mil-select-9b437e5d2c-10.deed.page/",
+  "status": "live",
+  "note": "2027-01-01 新平台探测批次：deed.page 匿名 PUT /v1/sites 独立静态站（永久、无 noindex、锚文本 dofollow），正文含原文与 hvdc 回链"
  }
 ]
