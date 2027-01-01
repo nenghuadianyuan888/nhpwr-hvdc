@@ -1,0 +1,76 @@
+name: api-backlinks-wave4
+
+on:
+  workflow_dispatch:
+    inputs:
+      per_platform:
+        description: "每个分片每个平台（telegraph/graph.org）发布篇数"
+        required: true
+        default: "500"
+      shards:
+        description: "分片数（并发 job 数）"
+        required: true
+        default: "20"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Publish API backlinks (shard ${{ matrix.shard }})
+        run: |
+          python3 tools/api_backlink_worker.py \
+            --shard ${{ matrix.shard }} \
+            --shards ${{ inputs.shards }} \
+            --per-platform ${{ inputs.per_platform }} \
+            --wave wave4
+      - name: Upload shard result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wave4-${{ matrix.shard }}
+          path: results/wave4_${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+  merge:
+    needs: publish
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Download all shard artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: wave4-*
+          path: results
+          merge-multiple: true
+      - name: Merge into ledger
+        run: python3 tools/api_backlink_merge.py results
+      - name: Commit and push
+        run: |
+          git config user.name "nenghuadianyuan"
+          git config user.email "18766446695@163.com"
+          git add tools/backlinks_extra.json
+          git diff --cached --quiet && echo "no changes" && exit 0
+          git commit -q -m "backlinks: API 批量发布 wave4（telegra.ph + graph.org 各 10000 条），台账自动合并"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --quiet && git push --quiet && echo pushed && break
+            sleep 5
+          done

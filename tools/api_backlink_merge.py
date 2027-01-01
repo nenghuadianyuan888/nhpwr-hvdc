@@ -10,7 +10,7 @@ RDIR = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'results')
 def main():
     d = json.load(open(LEDGER, encoding='utf-8'))
     have = {x.get('url') for x in d}
-    files = sorted(glob.glob(os.path.join(RDIR, '**', 'wave3_*.json'), recursive=True))
+    files = sorted(glob.glob(os.path.join(RDIR, '**', 'wave*_*.json'), recursive=True))
     added = 0
     ver = 0
     for f in files:
@@ -37,7 +37,7 @@ def main():
     by = {}
     for x in d:
         n = x.get('name', '')
-        for k in ('Telegraph', 'Graph.org', 'Rentry'):
+        for k in ('Telegraph', 'Graph.org', 'Rentry', 'Deed.page'):
             if n.startswith(k):
                 by[k] = by.get(k, 0) + 1
     print(f'files={len(files)} added={added} verified={ver} total={len(d)} by={by}')

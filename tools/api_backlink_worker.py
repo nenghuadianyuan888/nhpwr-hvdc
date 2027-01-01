@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""API 外链发布 worker（wave3：telegra.ph + graph.org 并行分片批量发布）
+"""API 外链发布 worker（wave4：telegra.ph + graph.org 并行分片批量发布，每平台万级）
 
 由 GitHub Actions matrix 调用，每个分片：
-  1) 从 hvdc.nhpwr.com sitemap 取新闻文章，按 shard 取互不重叠切片
+  1) 从多个站群站点 sitemap（默认 5 个航空电源站，hvdc 标题池已用尽）取新闻文章，按 shard 取互不重叠切片
   2) 过滤台账 tools/backlinks_extra.json 里已用过的标题
   3) 对 telegra.ph / graph.org 各发布 --per-platform 篇（新开账号、定期轮换账号，
      遇 FLOOD_WAIT 自适应退避/换号）
-  4) 每篇回访验证页面 200 且含 hvdc.nhpwr.com，结果写 results/wave3_<shard>.json
+  4) 每篇回访验证页面 200 且含 hvdc.nhpwr.com，结果写 results/<wave>_<shard>.json
 """
 import argparse, json, os, random, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
@@ -26,6 +26,7 @@ AVIATION = [('https://gpu.nhpwr.com/', '航空地面电源 GPU'),
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(ROOT, 'tools', 'backlinks_extra.json')
 RESULTS_DIR = os.path.join(ROOT, 'results')
+DEFAULT_SOURCES = ['gpu.nhpwr.com', '400hz.nhpwr.com', 'junyong.nhpwr.com', 'trailer.nhpwr.com', 'aviationpower.nhpwr.com']
 
 S = requests.Session()
 S.headers.update({'User-Agent': UA})
@@ -35,18 +36,22 @@ def log(*a):
     print(*a, flush=True)
 
 
-def sitemap_articles():
-    idx = S.get(f'{BASE}/sitemap.xml', timeout=40).text
-    maps = re.findall(r'<loc>([^<]+\.xml)</loc>', idx) or [f'{BASE}/sitemap-{i}.xml' for i in range(1, 15)]
-    urls = []
-    for m in maps:
+def sitemap_articles(hosts=None):
+    hosts = hosts or DEFAULT_SOURCES
+    urls = set()
+    for host in hosts:
         try:
-            t = S.get(m, timeout=40).text
+            idx = S.get(f'https://{host}/sitemap.xml', timeout=40).text
         except Exception as e:
-            log('sitemap err', m, e); continue
-        urls += re.findall(r'<loc>([^<]+)</loc>', t)
-    news = [u for u in urls if '/news/' in u and u.endswith('.html')]
-    return sorted(set(news))
+            log('sitemap idx err', host, e); continue
+        maps = re.findall(r'<loc>([^<]+\.xml)</loc>', idx) or [f'https://{host}/sitemap-{i}.xml' for i in range(1, 15)]
+        for m in maps:
+            try:
+                t = S.get(m, timeout=40).text
+            except Exception as e:
+                log('sitemap err', m, e); continue
+            urls.update(u for u in re.findall(r'<loc>([^<]+)</loc>', t) if '/news/' in u and u.endswith('.html'))
+    return sorted(urls)
 
 
 def ledger_titles():
@@ -57,7 +62,7 @@ def ledger_titles():
     s = set()
     for x in d:
         n = x.get('name', '')
-        if n.startswith(('Telegraph: ', 'Graph.org: ')):
+        if n.startswith(('Telegraph: ', 'Graph.org: ', 'Deed.page: ')):
             s.add(n.split(': ', 1)[1].strip())
     return s
 
@@ -181,21 +186,25 @@ def main():
     ap.add_argument('--shards', type=int, default=1)
     ap.add_argument('--per-platform', type=int, default=250)
     ap.add_argument('--seed', type=int, default=20270101)
+    ap.add_argument('--wave', default='wave4')
+    ap.add_argument('--sources', default=','.join(DEFAULT_SOURCES))
     a = ap.parse_args()
 
     used = ledger_titles()
-    arts = sitemap_articles()
+    arts = sitemap_articles([h.strip() for h in a.sources.split(',') if h.strip()])
     random.Random(a.seed).shuffle(arts)
     mine = arts[a.shard - 1::a.shards]
     log(f'shard {a.shard}/{a.shards} articles={len(arts)} mine={len(mine)} used_titles={len(used)}')
 
-    need = a.per_platform * len(PLATFORMS) + 5
+    need = a.per_platform + 30
     cand = mine[:min(len(mine), need * 2)]
     items = []
+    seen_t = set()
     with ThreadPoolExecutor(max_workers=8) as ex:
         for meta in ex.map(fetch_meta, cand):
-            if meta and meta[1] not in used:
+            if meta and meta[1] not in used and meta[1] not in seen_t:
                 items.append(meta)
+                seen_t.add(meta[1])
                 if len(items) >= need:
                     break
     log('candidates ready', len(items))
@@ -205,11 +214,11 @@ def main():
         recs = publish_platform(plat, api, label, items, a.per_platform, a.shard)
         allrecs += recs
         os.makedirs(RESULTS_DIR, exist_ok=True)
-        p = os.path.join(RESULTS_DIR, f'wave3_{a.shard}.json')
+        p = os.path.join(RESULTS_DIR, f'{a.wave}_{a.shard}.json')
         json.dump(allrecs, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     log('SUMMARY', json.dumps({p: sum(1 for r in allrecs if r['plat'] == p) for p, _, _ in PLATFORMS}),
         'verified', sum(1 for r in allrecs if r['verified']))
-    json.dump(allrecs, open(os.path.join(RESULTS_DIR, f'wave3_{a.shard}.json'), 'w', encoding='utf-8'),
+    json.dump(allrecs, open(os.path.join(RESULTS_DIR, f'{a.wave}_{a.shard}.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
 
 
