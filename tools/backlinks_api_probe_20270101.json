@@ -1,0 +1,35 @@
+{
+ "date": "2027-01-01",
+ "source": "GitHub coreyhaines31/marketingskills (skills/directory-submissions, skills/link-building)",
+ "targets_tested": [
+  {
+   "name": "TheSaaSDir 系列 14 个姐妹目录 (thesaasdir.com, saaslineup.com, indielineup.com, themicrosaasdir.com, theopensourcedir.com 等)",
+   "route": "HTTP POST /submit/ (无账号、无验证码) + /submit/autofill/ + /submit/verify-badge/ + /submit/floor/",
+   "result": "徽章回链验证全部通过，但 /submit/floor/ 显示 hvdc.nhpwr.com Domain Rating 0.5，低于免费收录门槛 DR 20；免费收录被拒，仅付费 Featured（$19/年）可选，未付费，未收录。partners 徽章页已回滚。"
+  },
+  {
+   "name": "Launchator (launchator.com/api/mcp)",
+   "route": "MCP JSON-RPC tools/list, tools/call submit_product",
+   "result": "MCP 接口可达，工具列表含 submit_product/get_badge_snippet/verify_backlink；submit_product 返回需要 access token（在 launchator.com/agents 登录后创建），未取得 token，未提交。"
+  },
+  {
+   "name": "Uneed (uneed.best/launch.txt)",
+   "route": "REST API /api/v1/auth/request-code → /auth/verify → /products → /launches",
+   "result": "需邮箱 6 位验证码登录；免费队列排期数月后，且上线日需 upvote score ≥20 才有 dofollow 回链；本轮未提交。"
+  },
+  {
+   "name": "llms.txt directories",
+   "route": "directory.llmstxt.cloud/submit (Turnstile), llmstxt.site/submit (Next.js server action), llmstxthub.com (503)",
+   "result": "Turnstile 拦截 / 无公开接口 / 站点 503，均未收录。"
+  }
+ ],
+ "published": {
+  "platform": "telegra.ph API createPage",
+  "count": 25,
+  "graph_org": "FLOOD_WAIT_1920（约 32 分钟后再试）",
+  "verified": "25/25 页面可访问且正文含 hvdc.nhpwr.com 回链",
+  "ledger_total": 296,
+  "script_windows": "C:\\Users\\能华电源\\Doubao\\chats\\2027-01-01\\backlink_win\\publish_batch4.py",
+  "results_windows": "C:\\Users\\能华电源\\Doubao\\chats\\2027-01-01\\backlink_win\\telegraph_results3.json"
+ }
+}
