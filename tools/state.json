@@ -1,15 +1,25 @@
 {
  "published": [
+  "auto-031b64fe4b",
+  "auto-27b119fc8e",
   "auto-2ad2c05592",
   "auto-2d2f69277c",
   "auto-3c183f9e5b",
+  "auto-3dff32b85c",
+  "auto-4162f8baeb",
+  "auto-52b463c9ed",
+  "auto-54095c60a5",
+  "auto-70a257c08a",
   "auto-7eaa84666d",
   "auto-83192c8ccd",
   "auto-95fdba7ee8",
   "auto-9a1ba21086",
   "auto-9fc832e320",
   "auto-a2bafadf21",
+  "auto-ad88513fac",
+  "auto-e0573a7d01",
   "auto-e0d9e4eeff",
+  "auto-fd515c0111",
   "kw-dc-breaker-fuse",
   "kw-dc-cabinet-400-630",
   "kw-dcdc-10kw-parallel",
@@ -54,6 +64,10 @@
   },
   {
    "date": "2026-12-31",
+   "count": 10
+  },
+  {
+   "date": "2027-01-01",
    "count": 10
   }
  ]
