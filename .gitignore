@@ -1,3 +1,6 @@
 shots/
 __pycache__/
 results/
+tools/news_index.json
+tools/mp_*.log
+tools/news_index.log
