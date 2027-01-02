@@ -196,8 +196,8 @@ def main():
     mine = arts[a.shard - 1::a.shards]
     log(f'shard {a.shard}/{a.shards} articles={len(arts)} mine={len(mine)} used_titles={len(used)}')
 
-    need = a.per_platform + 30
-    cand = mine[:min(len(mine), need * 2)]
+    need = a.per_platform + 60
+    cand = mine[:min(len(mine), need * 4)]
     items = []
     seen_t = set()
     with ThreadPoolExecutor(max_workers=8) as ex:
