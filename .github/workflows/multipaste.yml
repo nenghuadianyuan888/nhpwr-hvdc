@@ -1,0 +1,60 @@
+name: multipaste-backlinks
+
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: "平台 key: pastesdev / tempsh / mystrs / pasters / txtt0vc / dpasteorg"
+        required: true
+        default: "pastesdev"
+      shards:
+        description: "分片数（1-8，每个分片一个独立 runner IP，从 offset=shard*per_shard 开始）"
+        required: true
+        default: "1"
+      per_shard:
+        description: "每分片发布条数"
+        required: true
+        default: "300"
+      workers:
+        description: "分片内并发线程数"
+        required: true
+        default: "3"
+      delay:
+        description: "每条成功后的间隔秒数"
+        required: true
+        default: "0.3"
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests
+      - name: Publish (${{ inputs.platform }} shard ${{ matrix.shard }})
+        env:
+          OUT_FILE: tools/paste_results_${{ inputs.platform }}_${{ matrix.shard }}.jsonl
+        run: |
+          if [ "${{ matrix.shard }}" -ge "${{ inputs.shards }}" ]; then echo "shard >= shards, skip"; exit 0; fi
+          if [ -f tools/news_index.json.gz ]; then gunzip -c tools/news_index.json.gz > tools/news_index.json; fi
+          OFFSET=$(( ${{ matrix.shard }} * ${{ inputs.per_shard }} ))
+          python3 tools/multipaste_worker.py "${{ inputs.platform }}" "${{ inputs.per_shard }}" "${{ inputs.workers }}" "${{ inputs.delay }}" "$OFFSET"
+      - name: Upload shard result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mp-${{ inputs.platform }}-${{ matrix.shard }}-${{ github.run_id }}
+          path: tools/paste_results_${{ inputs.platform }}_${{ matrix.shard }}.jsonl
+          if-no-files-found: ignore
+          retention-days: 7

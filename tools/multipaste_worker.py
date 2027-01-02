@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """多平台匿名外链发布 worker v2（2027-01-02 第二轮新平台，带限速感知与退避重试）
 支持平台（key）: tempsh / pastesdev / pasters / txtt0vc / mystrs / dpastecom / dpasteorg
-用法: python3 tools/multipaste_worker.py <key> <target_count> [workers] [delay_seconds]
+用法: python3 tools/multipaste_worker.py <key> <target_count> [workers] [delay_seconds] [offset]
+      环境变量 OUT_FILE 可覆盖输出文件路径（用于 Actions 分片，避免各分片覆盖同一文件）
 说明: <target_count> 是"本次要新增"的条数（按结果文件已有行数续跑）。
       结果写入 tools/paste_results_<key>.jsonl；按平台独立，行数即已发布数。
       文章索引优先读 tools/news_index.json（由 tools/build_news_index.py 生成），没有则回退读 docs/news/*.html。
@@ -19,8 +20,9 @@ key = sys.argv[1]
 TARGET = int(sys.argv[2]) if len(sys.argv) > 2 else 100
 WORKERS = int(sys.argv[3]) if len(sys.argv) > 3 else 8
 DELAY = float(sys.argv[4]) if len(sys.argv) > 4 else 0.0
-OUT = os.path.join(ROOT, 'tools', f'paste_results_{key}.jsonl')
+OUT = os.environ.get('OUT_FILE') or os.path.join(ROOT, 'tools', f'paste_results_{key}.jsonl')
 SEED = 20270200 + sum(ord(c) for c in key)
+OFFSET = int(sys.argv[5]) if len(sys.argv) > 5 else 0
 
 
 def load_articles():
@@ -163,7 +165,7 @@ def main():
     arts = load_articles()
     order = list(range(len(arts)))
     random.Random(SEED).shuffle(order)
-    already = done_count()
+    already = OFFSET + done_count()
     todo = order[already:already + TARGET]
     print(f'{key}: articles={len(arts)} already={already} todo={len(todo)} workers={WORKERS} delay={DELAY}', flush=True)
     cnt = {'ok': 0, 'fail': 0, 'verified': 0}
